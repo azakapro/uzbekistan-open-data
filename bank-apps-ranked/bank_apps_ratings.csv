@@ -1,0 +1,36 @@
+rank,bank,app,app_store_rating,app_store_ratings,google_play_rating,google_play_ratings,google_play_installs,total_ratings,combined_rating
+1,Turon Bank,MyTuron,4.438,1161,4.889,10714,500K+,11875,4.845
+2,Universalbank,Unired,4.737,2410,4.858,19265,1M+,21675,4.845
+3,Asia Alliance Bank,Alliance Pay,3.835,546,4.834,40884,500K+,41430,4.821
+4,Ipak Yuli Bank,Ipak Yuli Mobile,4.85,114973,4.806,240373,1M+,355346,4.82
+5,Open Bank,Openbank UZ,4.849,16111,4.792,36469,1M+,52580,4.809
+6,Tenge Bank,Tenge24,4.823,19094,4.764,53334,1M+,72428,4.78
+7,Microcreditbank,Mavrid,4.557,3446,4.795,35397,1M+,38843,4.774
+8,Hamkorbank,Tez,4.512,2565,4.814,16119,1M+,18684,4.773
+9,Kapitalbank,Kapitalbank,4.47,5525,4.807,43609,1M+,49134,4.769
+10,Uzum Bank,Uzum Bank,4.793,74558,4.762,258634,10M+,333192,4.769
+11,Orient Finans Bank,OFB,4.573,7784,4.85,16959,100K+,24743,4.763
+12,National Bank (NBU),Milliy,4.562,16335,4.775,62229,5M+,78564,4.731
+13,Asakabank,Asakabank,4.767,9567,4.718,51604,1M+,61171,4.726
+14,Anorbank,Anorbank,4.688,6759,4.719,469971,10M+,476730,4.719
+15,APEX Bank,APEX,4.586,437,4.725,2411,500K+,2848,4.704
+16,SQB,SQB Mobile,4.898,16979,4.609,50246,1M+,67225,4.682
+17,TBC Bank,TBC Bank Uzbekistan,4.81,100307,4.644,698839,10M+,799146,4.665
+18,Hayot Bank,Hayot Bank,4.537,1062,4.661,3974,500K+,5036,4.635
+19,Trustbank,Trastpay,4.802,4185,4.524,15579,500K+,19764,4.583
+20,Business Development Bank,BRB,4.747,10357,4.167,4188,1M+,14545,4.58
+21,Aloqabank,Zoomrad,4.798,19787,4.406,109725,1M+,129512,4.466
+22,Agrobank,Agrobank Mobile,4.572,11738,4.213,10213,5M+,21951,4.405
+23,Xalq Bank,xazna,4.056,1856,4.298,48955,10M+,50811,4.289
+24,AVO Bank,AVO,3.833,2848,4.243,30206,5M+,33054,4.208
+25,Octobank,Octo-Mobile,4.606,2157,4.013,11428,500K+,13585,4.107
+26,Ipoteka Bank,Ipoteka Mobile,4.064,187,4.053,1312,500K+,1499,4.054
+27,Invest Finance Bank,InfinBANK,4.051,1036,3.886,14005,1M+,15041,3.897
+28,Davr Bank,Davr Mobile 2.0,4.057,508,3.745,3114,1M+,3622,3.789
+"not ranked (under 1,000 ratings)",Tayanch Bank,Tayanch,4.442,86,4.82,468,10K+,554,4.761
+"not ranked (under 1,000 ratings)",KDB Bank Uzbekistan,KDBUz Mobile,3.069,72,4.432,454,50K+,526,4.245
+"not ranked (under 1,000 ratings)",Garant Bank,Garant bank,4.057,35,3.871,513,100K+,548,3.883
+"not ranked (under 1,000 ratings)",Madad Invest Bank,mybank UZ,4.476,42,3.458,92,10K+,134,3.777
+"not ranked (under 1,000 ratings)",Ziraat Bank Uzbekistan,Ziraat Bank Mobile,2.667,6,2.774,41,10K+,47,2.76
+"not ranked (under 1,000 ratings)",Poytaxt Bank,Poytaxt Mobile,2.417,12,2.667,38,10K+,50,2.607
+no app,Bank Saderat Tashkent,,,,,,,,
