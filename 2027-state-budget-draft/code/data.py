@@ -28,7 +28,7 @@ DIGITAL_FUND_LOANS = (968.0, "968 000,0", 18)  # "Жалб этиладиган 
 # 3. Fund for fighting non-communicable diseases (annex 3, pages 27-28), million soums -> billion
 NCD_TOTAL = (4688.2375, "4 688 237,5")
 NCD = [
-    ("Other tasks of the fund (not itemised)", 1833.4395, "1 833 439,5"),
+    ("Tasks and functions of the fund (not itemised)", 1833.4395, "1 833 439,5"),
     ("National cancer programme", 981.2, "981 200,0"),
     ("Specialised outpatient care and surgery", 675.9, "675 900,0"),
     ("Children with spinal muscular atrophy", 236.25, "236 250,0"),

@@ -9,9 +9,9 @@ labels = {"VAT": "VAT (value added tax)", "Profit tax": "Profit tax on companies
           "Subsoil use tax": "Tax on mining (subsoil use)", "Personal income tax": "Personal income tax (most stays in local budgets)",
           "Excise tax": "Excise tax", "Customs duty": "Customs duty"}
 
-fig, y = poster("30 of every 100 soums the\nrepublic budget collects\nwill come from VAT",
+fig, y = poster("VAT brings 30 of every 100\nsoums the budget collects",
                 "Where the 2027 revenue of the republic budget (329.9 trillion soums) comes from,\n"
-                "soums out of every 100.", 5)
+                "soums out of every 100. Local budgets are not included.", 5)
 hbars(fig, [0.06, 0.125, 0.86, y - 0.16], [(labels[n], v) for n, v in rows], lambda v: f"{v:.0f}",
       [BLUE] + [LIGHTBLUE] * 7, xmax=36)
 footer(fig, "Source: draft law on the State Budget for 2027, annex 4 (revenue forecast of the republic budget; local budgets\n"
