@@ -1,0 +1,112 @@
+slide,slide_title,slide_subtitle_with_unit,series,category,value
+3,A country built by the young,,"Men, million",0–4,2.382
+3,A country built by the young,,"Men, million",5–9,2.0028
+3,A country built by the young,,"Men, million",10–14,1.7651
+3,A country built by the young,,"Men, million",15–19,1.6262
+3,A country built by the young,,"Men, million",20–24,1.3682
+3,A country built by the young,,"Men, million",25–29,1.3552
+3,A country built by the young,,"Men, million",30–34,1.6073
+3,A country built by the young,,"Men, million",35–39,1.5638
+3,A country built by the young,,"Men, million",40–44,1.344
+3,A country built by the young,,"Men, million",45–49,1.1192
+3,A country built by the young,,"Men, million",50–54,0.9482
+3,A country built by the young,,"Men, million",55–59,0.812
+3,A country built by the young,,"Men, million",60–64,0.7059
+3,A country built by the young,,"Men, million",65–69,0.5519
+3,A country built by the young,,"Men, million",70–74,0.3125
+3,A country built by the young,,"Men, million",75–79,0.1574
+3,A country built by the young,,"Men, million",80–84,0.0623
+3,A country built by the young,,"Men, million",85+,0.0822
+3,A country built by the young,,"Women, million",0–4,2.2251
+3,A country built by the young,,"Women, million",5–9,1.8568
+3,A country built by the young,,"Women, million",10–14,1.6414
+3,A country built by the young,,"Women, million",15–19,1.5296
+3,A country built by the young,,"Women, million",20–24,1.294
+3,A country built by the young,,"Women, million",25–29,1.2941
+3,A country built by the young,,"Women, million",30–34,1.5607
+3,A country built by the young,,"Women, million",35–39,1.5264
+3,A country built by the young,,"Women, million",40–44,1.3433
+3,A country built by the young,,"Women, million",45–49,1.1235
+3,A country built by the young,,"Women, million",50–54,0.9656
+3,A country built by the young,,"Women, million",55–59,0.8359
+3,A country built by the young,,"Women, million",60–64,0.7652
+3,A country built by the young,,"Women, million",65–69,0.6229
+3,A country built by the young,,"Women, million",70–74,0.3565
+3,A country built by the young,,"Women, million",75–79,0.1852
+3,A country built by the young,,"Women, million",80–84,0.0681
+3,A country built by the young,,"Women, million",85+,0.0868
+4,The big family is fading,,1989,1 child,16.6
+4,The big family is fading,,1989,2,21.2
+4,The big family is fading,,1989,3,15.2
+4,The big family is fading,,1989,4,11.3
+4,The big family is fading,,1989,5 or more,35.7
+4,The big family is fading,,2026,1 child,16.6
+4,The big family is fading,,2026,2,27.5
+4,The big family is fading,,2026,3,31.1
+4,The big family is fading,,2026,4,16
+4,The big family is fading,,2026,5 or more,8.8
+5,2.1 million residents were away from home,,,Work,1642.8
+5,2.1 million residents were away from home,,,Education,329.2
+5,2.1 million residents were away from home,,,Other reasons,35.4
+5,2.1 million residents were away from home,,,Family,33.3
+5,2.1 million residents were away from home,,,Tourism,16
+5,2.1 million residents were away from home,,,Medical treatment,15.9
+5,2.1 million residents were away from home,,,Business,15.1
+5,2.1 million residents were away from home,,,Business trip,3.2
+6,"More men than women, until age 45",,"Men minus women, thousand",0–4,156.9
+6,"More men than women, until age 45",,"Men minus women, thousand",5–9,146
+6,"More men than women, until age 45",,"Men minus women, thousand",10–14,123.7
+6,"More men than women, until age 45",,"Men minus women, thousand",15–19,96.6
+6,"More men than women, until age 45",,"Men minus women, thousand",20–24,74.2
+6,"More men than women, until age 45",,"Men minus women, thousand",25–29,61.1
+6,"More men than women, until age 45",,"Men minus women, thousand",30–34,46.6
+6,"More men than women, until age 45",,"Men minus women, thousand",35–39,37.4
+6,"More men than women, until age 45",,"Men minus women, thousand",40–44,0.7
+6,"More men than women, until age 45",,"Men minus women, thousand",45–49,-4.3
+6,"More men than women, until age 45",,"Men minus women, thousand",50–54,-17.4
+6,"More men than women, until age 45",,"Men minus women, thousand",55–59,-23.9
+6,"More men than women, until age 45",,"Men minus women, thousand",60–64,-59.3
+6,"More men than women, until age 45",,"Men minus women, thousand",65–69,-71
+6,"More men than women, until age 45",,"Men minus women, thousand",70–74,-44
+6,"More men than women, until age 45",,"Men minus women, thousand",75–79,-27.8
+6,"More men than women, until age 45",,"Men minus women, thousand",80–84,-5.8
+6,"More men than women, until age 45",,"Men minus women, thousand",85+,-4.6
+7,The gender gap in degrees is closing,,Men,15–24,6.7
+7,The gender gap in degrees is closing,,Men,25–49,16.4
+7,The gender gap in degrees is closing,,Men,50–54,10
+7,The gender gap in degrees is closing,,Men,55–59,11.2
+7,The gender gap in degrees is closing,,Men,60–64,17
+7,The gender gap in degrees is closing,,Men,65–69,18.6
+7,The gender gap in degrees is closing,,Men,70+,22.7
+7,The gender gap in degrees is closing,,Women,15–24,6.3
+7,The gender gap in degrees is closing,,Women,25–49,11.6
+7,The gender gap in degrees is closing,,Women,50–54,9.2
+7,The gender gap in degrees is closing,,Women,55–59,13.7
+7,The gender gap in degrees is closing,,Women,60–64,10.1
+7,The gender gap in degrees is closing,,Women,65–69,9.6
+7,The gender gap in degrees is closing,,Women,70+,9.1
+8,Tashkent has 2.6× the degree rate of Andijan,,,Tashkent City,24.9
+8,Tashkent has 2.6× the degree rate of Andijan,,,Navoi Region,14.9
+8,Tashkent has 2.6× the degree rate of Andijan,,,Karakalpakstan,13.1
+8,Tashkent has 2.6× the degree rate of Andijan,,,Uzbekistan average,12
+8,Tashkent has 2.6× the degree rate of Andijan,,,Surkhandarya,9.7
+8,Tashkent has 2.6× the degree rate of Andijan,,,Namangan,9.5
+8,Tashkent has 2.6× the degree rate of Andijan,,,Andijan,9.4
+9,9 in 10 residents identify as Uzbek,,,Uzbeks,89.4
+9,9 in 10 residents identify as Uzbek,,,Tajiks,3.3
+9,9 in 10 residents identify as Uzbek,,,Karakalpaks,2.2
+9,9 in 10 residents identify as Uzbek,,,Kazakhs,1.8
+9,9 in 10 residents identify as Uzbek,,,Russians,1.6
+9,9 in 10 residents identify as Uzbek,,,Kyrgyz,0.6
+9,9 in 10 residents identify as Uzbek,,,Turkmens,0.5
+9,9 in 10 residents identify as Uzbek,,,Other,0.8
+10,The farm is in the backyard,,"Household (dehkan) plots, %",Cattle,87.1
+10,The farm is in the backyard,,"Household (dehkan) plots, %",Sheep & goats,71.3
+10,The farm is in the backyard,,"Household (dehkan) plots, %",Poultry,38.3
+10,The farm is in the backyard,,"Household (dehkan) plots, %",Open-field crops,18.7
+10,The farm is in the backyard,,"Household (dehkan) plots, %",Orchards & other permanent crops,6.5
+10,The farm is in the backyard,,"Other holdings, %",Cattle,12.9
+10,The farm is in the backyard,,"Other holdings, %",Sheep & goats,28.7
+10,The farm is in the backyard,,"Other holdings, %",Poultry,61.7
+10,The farm is in the backyard,,"Other holdings, %",Open-field crops,81.3
+10,The farm is in the backyard,,"Other holdings, %",Orchards & other permanent crops,93.5
