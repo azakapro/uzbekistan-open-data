@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 96" width="1000" height="96" role="img" aria-label="A penguin in a doppi pulls a sled of bar charts through the snow.">
+<style>
+  @keyframes fall { from { transform: translate(0, 0); } to { transform: translate(var(--dx), 330px); } }
+  @keyframes twinkle { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+  @keyframes burst { 0% { transform: scale(2); opacity: 0; } 6% { opacity: 1; } 30% { transform: scale(24); opacity: .9; } 45%,100% { transform: scale(27); opacity: 0; } }
+  @keyframes walk { from { transform: translate(-160px, 84px) scale(1.15); } to { transform: translate(1170px, 84px) scale(1.15); } }
+  @keyframes waddle { 0%,100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+  @keyframes stepL { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+  @keyframes stepR { 0%,100% { transform: translateY(-4px); } 50% { transform: translateY(0); } }
+  @keyframes flap { 0%,100% { transform: rotate(8deg); } 50% { transform: rotate(-14deg); } }
+  @keyframes grow { 0%,15% { transform: scaleY(.15); } 45%,100% { transform: scaleY(1); } }
+  @keyframes glow { 0%,100% { opacity: .85; } 50% { opacity: 1; } }
+  .walker { animation: walk 22s linear 0s infinite; }
+  .waddle { transform-box: fill-box; transform-origin: 50% 100%; animation: waddle .7s ease-in-out infinite; }
+  .foot.fl { animation: stepL .7s ease-in-out infinite; }
+  .foot.fr { animation: stepR .7s ease-in-out infinite; }
+  .flip { transform-box: fill-box; transform-origin: 50% 10%; animation: flap .7s ease-in-out infinite; }
+  .fr2 { animation-direction: reverse; }
+  .bar { transform-box: fill-box; transform-origin: 50% 100%; animation: grow 22s ease-out infinite; }
+  .b2 { animation-delay: .4s; } .b3 { animation-delay: .8s; }
+  .burst { animation: burst 4.2s ease-out infinite; transform: scale(0); }
+    text { font-family: Inter, "Segoe UI", Helvetica, Arial, sans-serif; }
+</style>
+<g>
+<path d="M0,86 Q250,80 500,85 T1000,84" fill="none" stroke="#DCE6F2" stroke-width="3" stroke-linecap="round"/>
+
+<g class="walker">
+  <!-- sled with a small bar chart -->
+  <g transform="translate(-92,0)">
+    <path d="M-34,-6 L30,-6 Q40,-6 40,-14" fill="none" stroke="#8B5A2B" stroke-width="3" stroke-linecap="round"/>
+    <rect x="-32" y="-14" width="60" height="7" rx="2" fill="#B5793F"/>
+    <rect x="-26" y="-38" width="12" height="24" rx="2" fill="#A9C3EE" class="bar b1"/>
+    <rect x="-10" y="-52" width="12" height="38" rx="2" fill="#6B97E2" class="bar b2"/>
+    <rect x="6" y="-68" width="12" height="54" rx="2" fill="#2F6FD6" class="bar b3"/>
+    
+  </g>
+  <line x1="-52" y1="-16" x2="-14" y2="-30" stroke="#8B5A2B" stroke-width="1.6"/>
+  <!-- penguin -->
+  <g class="waddle">
+    <ellipse class="foot fl" cx="-9" cy="-1" rx="9" ry="3.6" fill="#F59E0B"/>
+    <ellipse class="foot fr" cx="9" cy="-1" rx="9" ry="3.6" fill="#F59E0B"/>
+    <ellipse cx="0" cy="-36" rx="24" ry="34" fill="#1C2230"/>
+    <ellipse cx="0" cy="-31" rx="16.5" ry="25" fill="#FBFBF7"/>
+    <ellipse class="flip fl2" cx="-23" cy="-34" rx="6" ry="17" fill="#1C2230"/>
+    <ellipse class="flip fr2" cx="23" cy="-34" rx="6" ry="17" fill="#1C2230"/>
+    <circle cx="-7.5" cy="-55" r="4.6" fill="#fff"/><circle cx="7.5" cy="-55" r="4.6" fill="#fff"/>
+    <circle cx="-6.5" cy="-54.5" r="2.3" fill="#1C2230" class="eye"/><circle cx="8.5" cy="-54.5" r="2.3" fill="#1C2230" class="eye"/>
+    <circle cx="-12" cy="-47" r="3" fill="#FF8FA3" opacity=".6"/><circle cx="12" cy="-47" r="3" fill="#FF8FA3" opacity=".6"/>
+    <path d="M-5,-49 L5,-49 L0,-43 Z" fill="#F59E0B"/>
+    <!-- scarf -->
+    <rect x="-20" y="-43" width="40" height="7" rx="3.5" fill="#D2483F"/>
+    <path d="M12,-38 L20,-38 L23,-20 L15,-20 Z" fill="#D2483F" class="scarf"/>
+    <rect x="-20" y="-41" width="40" height="1.6" fill="#FFD23F" opacity=".9"/>
+    <!-- doppi -->
+    <path d="M-15,-66 L15,-66 L13,-77 L-13,-77 Z" fill="#141414"/>
+    <path d="M-13,-77 L13,-77 L11,-80 L-11,-80 Z" fill="#141414"/>
+    <ellipse cx="-7" cy="-71.5" rx="1.4" ry="3.2" transform="rotate(25 -7 -71.5)" fill="#fff"/>
+    <ellipse cx="0" cy="-71.5" rx="1.4" ry="3.2" fill="#fff"/>
+    <ellipse cx="7" cy="-71.5" rx="1.4" ry="3.2" transform="rotate(-25 7 -71.5)" fill="#fff"/>
+    <rect x="-15" y="-67.5" width="30" height="1.5" fill="#fff" opacity=".85"/>
+  </g>
+</g>
+
+</g>
+</svg>
