@@ -1,0 +1,118 @@
+id,startup,sector,district,office_address,address_type,source
+1,Gorgona AI,AI,Shaykhantahur,Botir Zokirov ko'chasi 1a/1,published office,"Website, 2GIS"
+2,Cradle Vision Tech,AI,Mirzo Ulugbek,Parkent ko'chasi 131A,published office,"Website, 2GIS"
+3,Business Robots AI,AI,Shaykhantahur,Jangoh mavzesi 37,published office,"Register, Yandex"
+4,Zukko.AI,AI,Yunusabad,Mashinasozlar ko'chasi 8,published office,"Website, LinkedIn"
+5,TASS Vision,AI,Yakkasaray,Bog'ibo'ston ko'chasi 186,published office,Yandex
+6,AIsha AI,AI,Mirzo Ulugbek,Ziyolilar ko'chasi 9,published office,LinkedIn
+7,Kotib AI,AI,Shaykhantahur,Zulfiyaxonim ko'chasi 12,published office,"Yandex, Register"
+8,Dobek AI,AI,Bektemir,,"registered (legal) address, not shown",Register
+9,Syncall AI,AI,Yakkasaray,,"registered (legal) address, not shown",Register
+10,Lydya AI (Global Move),AI,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+11,NavAI,AI,Shaykhantahur,Navoiy ko'chasi 11A,published office,LinkedIn
+12,Inter AI,AI,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+13,Spiderlinked Silkway,AI,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+14,AIBACK,AI,Shaykhantahur,,"registered (legal) address, not shown",Register
+15,RestoMind AI,AI,Yashnabad,,"registered (legal) address, not shown",Register
+16,NEUROUZ,AI,Chilanzar,,"registered (legal) address, not shown",Register
+17,DeepView,AI,Mirabad,,"registered (legal) address, not shown",Register
+18,FINQ,Fintech,Mirabad,,"registered (legal) address, not shown",Register
+19,Hisobchi AI,AI,Yakkasaray,,"registered (legal) address, not shown",Register
+20,Sino AI,AI,Mirzo Ulugbek,Mustaqillik shoh ko'chasi 7,published office,"LinkedIn, Register"
+21,Mimoram AI,AI,Almazar,,"registered (legal) address, not shown",Register
+22,Tahrirchi,AI,Almazar,,"registered (legal) address, not shown",Register
+23,TAD Industries,AI,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+24,Unitlab AI,AI,Mirabad,,"registered (legal) address, not shown",Register
+25,Edfix,EdTech,Shaykhantahur,,"registered (legal) address, not shown",Register
+26,1Way,Mobility,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+27,Robosell,E-commerce,Shaykhantahur,,"registered (legal) address, not shown",Register
+28,Mohirdev,EdTech,Yashnabad,,"registered (legal) address, not shown","Register, Yandex"
+29,FOM Group,HealthTech,Yunusabad,,"registered (legal) address, not shown",Register
+30,Grimoire Entertainment,GameDev,Yunusabad,,"registered (legal) address, not shown",Register
+31,Movee,Logistics,Yunusabad,,"registered (legal) address, not shown",Register
+32,Delever,SaaS,Mirabad,,"registered (legal) address, not shown",Register
+33,Didox,SaaS,Yashnabad,,"registered (legal) address, not shown","Register, 2GIS"
+34,YorYor,E-commerce,Almazar,,"registered (legal) address, not shown",Register
+35,Damdaman,Travel,Yashnabad,,"registered (legal) address, not shown",Register
+36,HomeFix,PropTech,Shaykhantahur,,"registered (legal) address, not shown",Register
+37,Rotation,HRTech,Yangihayot,,"registered (legal) address, not shown",Register
+38,Smart Menu,SaaS,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+39,Geomotive,AdTech,Mirabad,,"registered (legal) address, not shown",Register
+40,Lola Animation,Media,Shaykhantahur,,"registered (legal) address, not shown",Register
+41,Catextra,ClimateTech,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+42,Screenix,HRTech,Shaykhantahur,,"registered (legal) address, not shown",Register
+43,TurTopar,Travel,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+44,Exode,EdTech,Yakkasaray,,"registered (legal) address, not shown",Register
+45,EdSmart,EdTech,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+46,Onvision,ClimateTech,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+47,Hudhud Kids,EdTech,Uchtepa,,"registered (legal) address, not shown",Register
+48,Lumi,EdTech,Shaykhantahur,,"registered (legal) address, not shown",Register
+49,TopCoach,EdTech,Yunusabad,,"registered (legal) address, not shown",Register
+50,MyTeacher,EdTech,Yunusabad,,"registered (legal) address, not shown",Register
+51,SellerCloudX,E-commerce,Chilanzar,,"registered (legal) address, not shown",Register
+52,BRB-TECH,Fintech,Yakkasaray,,"registered (legal) address, not shown",Register
+53,Atomika,EdTech,Shaykhantahur,,"registered (legal) address, not shown",Register
+54,Ishxona.uz,HRTech,Shaykhantahur,,"registered (legal) address, not shown",Register
+55,Osnova,EdTech,Shaykhantahur,,"registered (legal) address, not shown",Register
+56,Bigmart,E-commerce,Yakkasaray,,"registered (legal) address, not shown",Register
+57,Truck Go,Logistics,Yunusabad,,"registered (legal) address, not shown",Register
+58,Õsma,E-commerce,Almazar,,"registered (legal) address, not shown",Register
+59,NextEdge Solutions,Cybersecurity,Yunusabad,,"registered (legal) address, not shown",Register
+60,Click,Fintech,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+61,Payme,Fintech,Mirabad,,"registered (legal) address, not shown",Register
+62,Uysot,PropTech,Yunusabad,,"registered (legal) address, not shown",Register
+63,Flott,Fintech,Sergeli,,"registered (legal) address, not shown",Register
+64,Workly,HRTech,Yakkasaray,,"registered (legal) address, not shown",Register
+65,Express24,Delivery,Yakkasaray,,"registered (legal) address, not shown",Register
+66,Humans,Telecom & Fintech,Yashnabad,,"registered (legal) address, not shown",Register
+67,Billz,Retail SaaS,Yunusabad,Amir Temur shoh ko'chasi 110,published office,Yandex
+68,Bito,SaaS,Shaykhantahur,Anhor bo'yi 57A,published office,Yandex
+69,Smartup (Green White Solutions),SaaS,Shaykhantahur,Beshyog'och mavzesi 22,published office,"Yandex, Register"
+70,Paylov,Fintech,Yunusabad,Kichik halqa yo'li 44,published office,Yandex
+71,Najot Ta'lim,EdTech,Shaykhantahur,Xadra mavzesi 1,published office,Yandex
+72,Verifix,HRTech,Yashnabad,Maxtumquli ko'chasi 112,published office,Yandex
+73,Optochka,SaaS,Mirzo Ulugbek,Buyuk Ipak Yo'li 38,published office,Yandex
+74,NumTech,GovTech,Yunusabad,,"registered (legal) address, not shown",Register
+75,SAT Makon,EdTech,Chilanzar,,"registered (legal) address, not shown",Register
+76,TezMed,HealthTech,Yunusabad,,"registered (legal) address, not shown",Register
+77,Student-Chat,EdTech,Yunusabad,,"registered (legal) address, not shown",Register
+78,Paramedics,HealthTech,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+79,Dwish,Marketing,Mirabad,,"registered (legal) address, not shown",Register
+80,AI-BROK,EdTech,Mirabad,,"registered (legal) address, not shown",Register
+81,Secondbloom,Marketplace,Shaykhantahur,,"registered (legal) address, not shown",Register
+82,Azma Accounting,Fintech,Yunusabad,,"registered (legal) address, not shown",Register
+83,Fleetroot,Logistics,Yunusabad,,"registered (legal) address, not shown",Register
+84,Nedvigo,PropTech,Mirabad,,"registered (legal) address, not shown",Register
+85,Red Snow Games,GameDev,Yakkasaray,,"registered (legal) address, not shown",Register
+86,Sirly,ClimateTech,Almazar,,"registered (legal) address, not shown",Register
+87,Uspace,Water & B2G SaaS,Mirabad,,"registered (legal) address, not shown",Register
+88,Moomkin,AdTech,Chilanzar,,"registered (legal) address, not shown",Register
+89,Arendum,Logistics,Chilanzar,,"registered (legal) address, not shown",Register
+90,FreshLine,AgriTech,Yashnabad,,"registered (legal) address, not shown",Register
+91,Di-ORA,SaaS,Yunusabad,,"registered (legal) address, not shown",Register
+92,Amanat Capital,Fintech,Shaykhantahur,,"registered (legal) address, not shown",Register
+93,Mentour,EdTech,Yunusabad,,"registered (legal) address, not shown",Register
+94,Imkontop,Fintech,Almazar,,"registered (legal) address, not shown",Register
+95,Safora,Travel,Yakkasaray,,"registered (legal) address, not shown",Register
+96,TOMU,EdTech,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+97,Cerberus,Cybersecurity,Mirabad,,"registered (legal) address, not shown",Register
+98,Multi BOS,SaaS,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+99,Human Nest,Consumer,Yashnabad,,"registered (legal) address, not shown",Register
+100,Uzum,E-commerce & Fintech,Yunusabad,,"registered (legal) address, not shown",Register
+101,Magis Corp,Other,Yunusabad,,"registered (legal) address, not shown",Register
+102,AI Legal Technology,AI,Yunusabad,,"registered (legal) address, not shown",Register
+103,Mulk Protocol,PropTech,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
+104,Socratic,EdTech,Uchtepa,,"registered (legal) address, not shown",Register
+105,Nomakler,PropTech,Shaykhantahur,,"registered (legal) address, not shown",Register
+106,Chocolate Digital,Marketing,Mirabad,,"registered (legal) address, not shown",Register
+107,BookIt,Booking,Shaykhantahur,,"registered (legal) address, not shown",Register
+108,ADRIDE,Mobility,Yashnabad,,"registered (legal) address, not shown",Register
+109,RentZor,Rental,Mirabad,,"registered (legal) address, not shown",Register
+110,OSON SOFT,SaaS,Yunusabad,,"registered (legal) address, not shown",Register
+111,Databazaar,AI,Yashnabad,,"registered (legal) address, not shown",Register
+112,Redream,PropTech,Shaykhantahur,,"registered (legal) address, not shown",Register
+113,GrowyMe,Other,Yakkasaray,,"registered (legal) address, not shown",Register
+114,Tirgo,Logistics,Yakkasaray,,"registered (legal) address, not shown",Register
+115,Smartcast Media,AdTech,Mirabad,,"registered (legal) address, not shown",Register
+116,TRIPLEA Carhub,Automotive,Chilanzar,,"registered (legal) address, not shown",Register
+117,Buyursin,Marketplace,Mirzo Ulugbek,,"registered (legal) address, not shown",Register
