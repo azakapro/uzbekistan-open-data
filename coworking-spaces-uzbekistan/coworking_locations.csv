@@ -1,0 +1,64 @@
+id,region,city,operator,branch,type,address,district_or_note,sources
+1,Tashkent city,Tashkent,C-Space,Aero,Coworking,"Babur St, 58A",Yakkasaray district; listed as 'Airport' on maps,cspace.uz; Yandex; 2GIS
+2,Tashkent city,Tashkent,C-Space,Beruniy,Coworking,"Mukhbir St, 3A","Almazar district; 650+ m2, 115 workplaces (Spot.uz)",cspace.uz; Yandex; 2GIS
+3,Tashkent city,Tashkent,C-Space,Chust,Coworking,"Chust St, 1","Mirzo Ulugbek district; flagship since 2018; ~1,500 m2 (Spot.uz)",cspace.uz; Yandex; 2GIS
+4,Tashkent city,Tashkent,C-Space,Elbek,Coworking,"Elbek St, 7",Yashnabad district,cspace.uz; Yandex; 2GIS
+5,Tashkent city,Tashkent,C-Space,Labzak,Coworking,"Labzak St, 64A","Shaykhantahur district; 1,000+ m2, 150+ workplaces (Spot.uz)",cspace.uz; Yandex; 2GIS
+6,Tashkent city,Tashkent,C-Space,Muqimiy,Coworking,"Chilanzar St, 1B",Chilanzar district,cspace.uz; Yandex; 2GIS
+7,Tashkent city,Tashkent,C-Space,Newport,Coworking,"Oq Yo'l 3rd lane, 14",Yakkasaray district; new branch,cspace.uz; Yandex; 2GIS
+8,Tashkent city,Tashkent,C-Space,Park,Coworking,"Durmon Yuli St, 1",Mirzo Ulugbek district; new branch,cspace.uz; 2GIS; Google
+9,Tashkent city,Tashkent,C-Space,SWG Minor,Coworking,"Zulfiyakhonim St, 27/29",Shaykhantahur district; new branch,cspace.uz; Spot.uz
+10,Tashkent city,Tashkent,C-Space,Sayram,Coworking,"Sayram St, 27 (site: Kalandar St)",Mirzo Ulugbek district,cspace.uz; Yandex; 2GIS
+11,Tashkent city,Tashkent,C-Space,Shevchenko,Coworking,"Taras Shevchenko St, 21",Mirabad district,cspace.uz; Yandex; 2GIS
+12,Tashkent city,Tashkent,C-Space,Yunusabad,Coworking,"Yunusabad, 12th quarter, 20A","Yunusabad district; ~3,000 m2 (Spot.uz)",cspace.uz; Yandex; 2GIS
+13,Tashkent city,Tashkent,Atlas,,Coworking,"Turkkurgan St, 9A",Shaykhantahur district,2GIS
+14,Tashkent city,Tashkent,Aventus,,Coworking,"Shahjahan St, 65",Yakkasaray district; business centre with coworking,2GIS
+15,Tashkent city,Tashkent,Avenue47,,Coworking,Diyor mahalla,Chilanzar district,Yandex
+16,Tashkent city,Tashkent,BB Works,Atrium,Coworking,"Aybek St, 18/1 (Atrium BC)",Mirabad district; Yandex wrongly marks it closed,bbworks.uz; Spot.uz (Oct 2026)
+17,Tashkent city,Tashkent,BB Works,Onyx,Coworking,"Akkurgan St, 31 (Onyx BC, 5th floor)",Mirzo Ulugbek district; Yandex wrongly marks it closed,bbworks.uz; Spot.uz (Oct 2026); Google
+18,Tashkent city,Tashkent,Business Shark,Aviasozlar,Coworking,"Aviasozlar 2nd lane, 8/1",Yashnabad district,Yandex; Spot.uz
+19,Tashkent city,Tashkent,Business Shark,Rakat,Coworking,"Imam at-Termezi St, 31",Yakkasaray district,Yandex; 2GIS; Spot.uz; Google
+20,Tashkent city,Tashkent,Diba Innovation Hub,,Coworking,"Mirzo Ulugbek St, 32",Mirzo Ulugbek district,Yandex; Google
+21,Tashkent city,Tashkent,GroundZero,Kitob Olami,Coworking,"Mustaqillik Ave, 6",Mirzo Ulugbek district,Yandex; 2GIS; Spot.uz; Google
+22,Tashkent city,Tashkent,GroundZero,Minor,Coworking,"Minor massif, 57",Yunusabad district,Yandex; 2GIS; Spot.uz; Google
+23,Tashkent city,Tashkent,GroundZero,Sharq,Coworking,"Taraqqiyot 2nd passage, 31",Yashnabad district,Yandex; 2GIS; Spot.uz
+24,Tashkent city,Tashkent,Impact.T,Hub,Coworking,"Bogibuston St, 186",Yakkasaray district; four floors (Spot.uz),Yandex; 2GIS; Spot.uz
+25,Tashkent city,Tashkent,Impact.T,Studio,Coworking,"Damariq St, 41",Yakkasaray district,Yandex; 2GIS; Spot.uz
+26,Tashkent city,Tashkent,Live-Work-Network,,Coworking,"Bogishamol St, 105",Yunusabad district,2GIS; Yandex
+27,Tashkent city,Tashkent,Makon,,Coworking,"Lashkarbegi St, 13 (Akay City)",Mirzo Ulugbek district,Yandex; 2GIS; Google
+28,Tashkent city,Tashkent,Materia,,Coworking,"Istiqbol St, 39",Yashnabad district; design studio and coworking,Yandex
+29,Tashkent city,Tashkent,Naesmi RUz,,Coworking,"Mustaqillik Ave, 4B",Mirzo Ulugbek district,Yandex
+30,Tashkent city,Tashkent,Nest Workspace,,Coworking,"Islam Karimov St, 1A/1 (E Blok)",Shaykhantahur district,Yandex
+31,Tashkent city,Tashkent,Potok,Alay Bazaar,Coworking,"Oloy bozori dead-end, 63",Yunusabad district,Yandex; 2GIS
+32,Tashkent city,Tashkent,Potok,Tarobiy,Coworking,"Mahmud Tarobiy St, 4A",Yakkasaray district,Yandex; 2GIS
+33,Tashkent city,Tashkent,Qollab,,Coworking,"Sebzor massif, 4B",Almazar district,Yandex
+34,Tashkent city,Tashkent,Rooms,,Coworking,"Yalangach St, 128/1","Mirzo Ulugbek district; ~2,300 m2, 350+ people (Spot.uz)",Yandex; 2GIS; Spot.uz; Google
+35,Tashkent city,Tashkent,U-Enter,,Coworking,"Shahrisabz St, 25",Mirabad district; business incubator and coworking,Yandex; Spot.uz; Google
+36,Tashkent city,Tashkent,Ziyookline,,Coworking,"Injobod St, 32",Yunusabad district,Yandex; 2GIS
+37,Tashkent city,Tashkent,[hub] module,,Coworking,"Taras Shevchenko St, 42",Mirabad district; workspace for 30 people (Spot.uz),Yandex; 2GIS; Spot.uz; Google
+38,Tashkent city,Tashkent,IT Park,Headquarters,IT Park / public,"Mo'minov St, 7/2",,Yandex; it-park.uz
+39,Fergana,Fergana,C-Space,Farg'ona,Coworking,"Shukrona St, 30",,cspace.uz; Yandex; Google
+40,Fergana,Fergana,Cowora,,Coworking,"Mustaqillik St, 7",,Yandex; Google
+41,Fergana,Kokand,Enerzon,,Coworking,"Movarounnahr St, 57",Meeting hall and coworking,Yandex
+42,Fergana,Margilan,IT Park,Margilan,IT Park / public,"Hiyobon St, 65",,it-park.uz; Yandex
+43,Fergana,Fergana,Yoshlar Innovatsiya Markazi,,Youth centre / public,"Farg'ona St, 84",Youth innovation centre,Yandex
+44,Samarkand,Samarkand,BM Coworking,,Coworking,"Rudaki St, 77",Café and coworking,Google
+45,Samarkand,Samarkand,Hot Spot,,Coworking,"Gagarin St, 61A",,Yandex; Google
+46,Samarkand,Samarkand,IT Park,Samarkand,IT Park / public,"Amir Temur St, 224",,it-park.uz; Yandex; Google
+47,Navoi,Navoi,Collabrium,,Coworking,"Amir Temur St, 77A",Opened April 2024,Yandex; Google; Spot.uz (Apr 2024)
+48,Navoi,Navoi,Nc,,Coworking,"Alisher Navoi St, 36",,Yandex
+49,Navoi,Navoi,IT Park,Navoi,IT Park / public,"G'alaba St, 85 (Yandex); Sadriddin Ayni St, 27 (site)",Addresses differ between site and map,it-park.uz; Yandex
+50,Karakalpakstan,Nukus,Success Zone,,Coworking,"O'zbekiston St, 20",,Yandex; Google
+51,Karakalpakstan,Nukus,IT Park,Karakalpakstan,IT Park / public,"A. Shamuratova St, 92",,Yandex; it-park.uz
+52,Khorezm,Urgench,Nook coworking,,Coworking,"Islam Karimov St, 112",,Yandex
+53,Khorezm,Urgench,IT Park,Khorezm,IT Park / public,"Kohna Urganch St, 6",,Yandex; Google
+54,Tashkent region,Yangiyul,CoWorking Markazi,,Coworking,"Toshkent shoh St, 43",,Yandex
+55,Tashkent region,Nurafshon,IT Park,Nurafshon,IT Park / public,Nurafshon Business City,,Yandex
+56,Kashkadarya,Karshi,IT Park,Kokdala,IT Park / public,"Kokdala district (Karshi, 5th micro-district)",,Yandex; Spot.uz (Jul 2024)
+57,Kashkadarya,Karshi,Qarshi Youth Technopark,,Youth centre / public,"Alisher Navoi St, 225/1",,Yandex; Google
+58,Andijan,Andijan,IT Park,Andijan (Digital City),IT Park / public,"Bobur shoh St, 2",,it-park.uz; Yandex; Google
+59,Namangan,Namangan,IT Park,Namangan,IT Park / public,"Amir Temur St, 3",,Yandex; Google
+60,Surkhandarya,Termez,IT Park,Termez,IT Park / public,"Al-Hakim at-Termiziy St, 28A",,Yandex
+61,Bukhara,Bukhara,IT Park,Bukhara (temporary),IT Park / public,"B. Naqshband St, 44 (site); Turki Jandi mahalla (Yandex)",Addresses differ between site and map,it-park.uz; Yandex
+62,Jizzakh,Jizzakh,IT Park,Jizzakh,IT Park / public,"Sh. Rashidov St, 64",,it-park.uz
+63,Syrdarya,Gulistan,IT Park,Syrdarya,IT Park / public,"Guliston St, 4",,it-park.uz; Yandex; Google
