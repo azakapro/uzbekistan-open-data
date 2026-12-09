@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/new_year_banner.svg" width="100%" alt="Uzbekistan in data. Happy New Year 2027. A penguin in a doppi pulls a sled of bar charts through the snow."></p>
+<img src="assets/penguin_walk.svg" width="100%" alt="A penguin in a doppi pulls a sled of bar charts through the snow.">
 
 # Uzbekistan in data
 
@@ -12,6 +12,8 @@
 Every chart I post comes with its numbers. Each folder below holds one post: the data as CSV, the image or carousel as posted, and a README with the sources (with links and dates), the method and the limits of the data.
 
 ---
+
+<img src="assets/penguin_walk_back.svg" width="100%" alt="">
 
 ## Gallery
 
@@ -82,6 +84,8 @@ Five charts from the draft law published by the Ministry of Economy and Finance 
 | 27 Nov 2026 | [2026 census: 39,047,300 people](census-2026/) | National Statistics Committee |
 
 ---
+
+<img src="assets/penguin_walk.svg" width="100%" alt="">
 
 ## What is in each folder
 
