@@ -1,0 +1,661 @@
+{
+ "M": [
+  [
+   "1994 W",
+   "Freestyle Skiing",
+   "Aerials, Women",
+   "Lina Cheryazova",
+   "Gold"
+  ],
+  [
+   "1996 S",
+   "Boxing",
+   "Light-Middleweight, Men",
+   "Karim Tulaganov",
+   "Bronze"
+  ],
+  [
+   "1996 S",
+   "Judo",
+   "Middleweight, Men",
+   "Armen Bagdasarov",
+   "Silver"
+  ],
+  [
+   "2000 S",
+   "Boxing",
+   "Light-Welterweight, Men",
+   "Mukhammadkadyr Abdullayev",
+   "Gold"
+  ],
+  [
+   "2000 S",
+   "Boxing",
+   "Light-Heavyweight, Men",
+   "Sergey Mikhaylov",
+   "Bronze"
+  ],
+  [
+   "2000 S",
+   "Boxing",
+   "Super-Heavyweight, Men",
+   "Rustam Saidov",
+   "Bronze"
+  ],
+  [
+   "2000 S",
+   "Wrestling",
+   "Super-Heavyweight, Freestyle, Men",
+   "Artur Taymazov",
+   "Silver"
+  ],
+  [
+   "2004 S",
+   "Boxing",
+   "Bantamweight, Men",
+   "Bakhodirdzhon Sultanov",
+   "Bronze"
+  ],
+  [
+   "2004 S",
+   "Boxing",
+   "Light-Heavyweight, Men",
+   "Utkirbek Khaydarov",
+   "Bronze"
+  ],
+  [
+   "2004 S",
+   "Wrestling",
+   "Middleweight, Greco-Roman, Men",
+   "Aleksandr Dokturishvili",
+   "Gold"
+  ],
+  [
+   "2004 S",
+   "Wrestling",
+   "Heavyweight, Freestyle, Men",
+   "Magomed Ibragimov",
+   "Silver"
+  ],
+  [
+   "2004 S",
+   "Wrestling",
+   "Super-Heavyweight, Freestyle, Men",
+   "Artur Taymazov",
+   "Gold"
+  ],
+  [
+   "2008 S",
+   "Artistic Gymnastics",
+   "Parallel Bars, Men",
+   "Anton Fokin",
+   "Bronze"
+  ],
+  [
+   "2008 S",
+   "Judo",
+   "Extra-Lightweight, Men",
+   "Rishod Sobirov",
+   "Bronze"
+  ],
+  [
+   "2008 S",
+   "Judo",
+   "Heavyweight, Men",
+   "Abdullo Tangriyev",
+   "Silver"
+  ],
+  [
+   "2008 S",
+   "Trampolining",
+   "Individual, Women",
+   "Yekaterina Khilko",
+   "Bronze"
+  ],
+  [
+   "2012 S",
+   "Boxing",
+   "Middleweight, Men",
+   "Abbos Atoyev",
+   "Bronze"
+  ],
+  [
+   "2012 S",
+   "Judo",
+   "Extra-Lightweight, Men",
+   "Rishod Sobirov",
+   "Bronze"
+  ],
+  [
+   "2012 S",
+   "Weightlifting",
+   "Heavyweight, Men",
+   "Ivan Yefremov",
+   "Bronze"
+  ],
+  [
+   "2016 S",
+   "Boxing",
+   "Light-Flyweight, Men",
+   "Hasanboy Dusmatov",
+   "Gold"
+  ],
+  [
+   "2016 S",
+   "Boxing",
+   "Flyweight, Men",
+   "Shakhob Zoirov",
+   "Gold"
+  ],
+  [
+   "2016 S",
+   "Boxing",
+   "Bantamweight, Men",
+   "Murodzhon Akhmadaliyev",
+   "Bronze"
+  ],
+  [
+   "2016 S",
+   "Boxing",
+   "Light-Welterweight, Men",
+   "Fazliddin Gaybnazarov",
+   "Gold"
+  ],
+  [
+   "2016 S",
+   "Boxing",
+   "Welterweight, Men",
+   "Shakhram Giyasov",
+   "Silver"
+  ],
+  [
+   "2016 S",
+   "Boxing",
+   "Middleweight, Men",
+   "Bektemir Melikuziyev",
+   "Silver"
+  ],
+  [
+   "2016 S",
+   "Boxing",
+   "Heavyweight, Men",
+   "Rustam Tulaganov",
+   "Bronze"
+  ],
+  [
+   "2016 S",
+   "Judo",
+   "Extra-Lightweight, Men",
+   "Diyorbek Urozboyev",
+   "Bronze"
+  ],
+  [
+   "2016 S",
+   "Judo",
+   "Half-Lightweight, Men",
+   "Rishod Sobirov",
+   "Bronze"
+  ],
+  [
+   "2016 S",
+   "Weightlifting",
+   "Heavyweight, Men",
+   "Ruslan Nurudinov",
+   "Gold"
+  ],
+  [
+   "2016 S",
+   "Wrestling",
+   "Featherweight, Greco-Roman, Men",
+   "Elmurat Tasmuradov",
+   "Bronze"
+  ],
+  [
+   "2016 S",
+   "Wrestling",
+   "Welterweight, Freestyle, Men",
+   "Ikhtiyor Navruzov",
+   "Bronze"
+  ],
+  [
+   "2016 S",
+   "Wrestling",
+   "Heavyweight, Freestyle, Men",
+   "Magomed Ibragimov",
+   "Bronze"
+  ],
+  [
+   "2020 S",
+   "Boxing",
+   "Super-Heavyweight, Men",
+   "Bakhodir Jalolov",
+   "Gold"
+  ],
+  [
+   "2020 S",
+   "Judo",
+   "Middleweight, Men",
+   "Davlat Bobonov",
+   "Bronze"
+  ],
+  [
+   "2020 S",
+   "Taekwondo",
+   "Featherweight, Men",
+   "Ulugbek Rashitov",
+   "Gold"
+  ],
+  [
+   "2020 S",
+   "Weightlifting",
+   "Heavyweight, Men",
+   "Akbar Djuraev",
+   "Gold"
+  ],
+  [
+   "2020 S",
+   "Wrestling",
+   "Middleweight, Freestyle, Men",
+   "Bekzod Abdurakhmonov",
+   "Bronze"
+  ],
+  [
+   "2024 S",
+   "Boxing",
+   "Flyweight, Men",
+   "Hasanboy Dusmatov",
+   "Gold"
+  ],
+  [
+   "2024 S",
+   "Boxing",
+   "Featherweight, Men",
+   "Abdumalik Khalokov",
+   "Gold"
+  ],
+  [
+   "2024 S",
+   "Boxing",
+   "Welterweight, Men",
+   "Asadkhuja Muydinkhujaev",
+   "Gold"
+  ],
+  [
+   "2024 S",
+   "Boxing",
+   "Heavyweight, Men",
+   "Lazizbek Mullojonov",
+   "Gold"
+  ],
+  [
+   "2024 S",
+   "Boxing",
+   "Super-Heavyweight, Men",
+   "Bakhodir Jalolov",
+   "Gold"
+  ],
+  [
+   "2024 S",
+   "Judo",
+   "Half-Heavyweight, Men",
+   "Muzaffarbek Turoboyev",
+   "Bronze"
+  ],
+  [
+   "2024 S",
+   "Judo",
+   "Heavyweight, Men",
+   "Alisher Yusupov",
+   "Bronze"
+  ],
+  [
+   "2024 S",
+   "Judo",
+   "Half-Lightweight, Women",
+   "Diyora Keldiyorova",
+   "Gold"
+  ],
+  [
+   "2024 S",
+   "Taekwondo",
+   "Featherweight, Men",
+   "Ulugbek Rashitov",
+   "Gold"
+  ],
+  [
+   "2024 S",
+   "Taekwondo",
+   "Heavyweight, Women",
+   "Svetlana Osipova",
+   "Silver"
+  ],
+  [
+   "2024 S",
+   "Weightlifting",
+   "Heavyweight, Men",
+   "Akbar Djuraev",
+   "Silver"
+  ],
+  [
+   "2024 S",
+   "Wrestling",
+   "Featherweight, Freestyle, Men",
+   "Gulomjon Abdullaev",
+   "Bronze"
+  ],
+  [
+   "2024 S",
+   "Wrestling",
+   "Middleweight, Freestyle, Men",
+   "Razambek Zhamalov",
+   "Gold"
+  ]
+ ],
+ "tot": {
+  "Gold": 19,
+  "Bronze": 23,
+  "Silver": 8
+ },
+ "by_sport": {
+  "Freestyle Skiing": {
+   "Gold": 1
+  },
+  "Boxing": {
+   "Bronze": 8,
+   "Gold": 10,
+   "Silver": 2
+  },
+  "Judo": {
+   "Silver": 2,
+   "Bronze": 7,
+   "Gold": 1
+  },
+  "Wrestling": {
+   "Silver": 2,
+   "Gold": 3,
+   "Bronze": 5
+  },
+  "Artistic Gymnastics": {
+   "Bronze": 1
+  },
+  "Trampolining": {
+   "Bronze": 1
+  },
+  "Weightlifting": {
+   "Bronze": 1,
+   "Gold": 2,
+   "Silver": 1
+  },
+  "Taekwondo": {
+   "Gold": 2,
+   "Silver": 1
+  }
+ },
+ "by_games": {
+  "1994 W": {
+   "Gold": 1
+  },
+  "1996 S": {
+   "Bronze": 1,
+   "Silver": 1
+  },
+  "2000 S": {
+   "Gold": 1,
+   "Bronze": 2,
+   "Silver": 1
+  },
+  "2004 S": {
+   "Bronze": 2,
+   "Gold": 2,
+   "Silver": 1
+  },
+  "2008 S": {
+   "Bronze": 3,
+   "Silver": 1
+  },
+  "2012 S": {
+   "Bronze": 3
+  },
+  "2016 S": {
+   "Gold": 4,
+   "Bronze": 7,
+   "Silver": 2
+  },
+  "2020 S": {
+   "Gold": 3,
+   "Bronze": 2
+  },
+  "2024 S": {
+   "Gold": 8,
+   "Bronze": 3,
+   "Silver": 2
+  }
+ },
+ "OLY_SPORT": {
+  "Boxing": [
+   10,
+   2,
+   8
+  ],
+  "Wrestling": [
+   3,
+   2,
+   5
+  ],
+  "Weightlifting": [
+   2,
+   1,
+   1
+  ],
+  "Taekwondo": [
+   2,
+   1,
+   0
+  ],
+  "Judo": [
+   1,
+   2,
+   7
+  ],
+  "Freestyle Skiing": [
+   1,
+   0,
+   0
+  ],
+  "Artistic Gymnastics": [
+   0,
+   0,
+   1
+  ],
+  "Trampolining": [
+   0,
+   0,
+   1
+  ]
+ },
+ "OLY_GAMES": {
+  "2024 S": [
+   8,
+   2,
+   3
+  ],
+  "2016 S": [
+   4,
+   2,
+   7
+  ],
+  "2020 S": [
+   3,
+   0,
+   2
+  ],
+  "2004 S": [
+   2,
+   1,
+   2
+  ],
+  "2000 S": [
+   1,
+   1,
+   2
+  ],
+  "1994 W": [
+   1,
+   0,
+   0
+  ],
+  "2008 S": [
+   0,
+   1,
+   3
+  ],
+  "1996 S": [
+   0,
+   1,
+   1
+  ],
+  "2012 S": [
+   0,
+   0,
+   3
+  ]
+ },
+ "FIGHT": [
+  "Boxing",
+  "Wrestling",
+  "Judo",
+  "Taekwondo"
+ ],
+ "OTHER": [
+  "Weightlifting",
+  "Artistic Gymnastics",
+  "Trampolining",
+  "Freestyle Skiing"
+ ],
+ "women": [
+  [
+   "1994 W",
+   "Freestyle Skiing",
+   "Aerials, Women",
+   "Lina Cheryazova",
+   "Gold"
+  ],
+  [
+   "2008 S",
+   "Trampolining",
+   "Individual, Women",
+   "Yekaterina Khilko",
+   "Bronze"
+  ],
+  [
+   "2024 S",
+   "Judo",
+   "Half-Lightweight, Women",
+   "Diyora Keldiyorova",
+   "Gold"
+  ],
+  [
+   "2024 S",
+   "Taekwondo",
+   "Heavyweight, Women",
+   "Svetlana Osipova",
+   "Silver"
+  ]
+ ],
+ "per": {
+  "Lina Cheryazova": 1,
+  "Karim Tulaganov": 1,
+  "Armen Bagdasarov": 1,
+  "Mukhammadkadyr Abdullayev": 1,
+  "Sergey Mikhaylov": 1,
+  "Rustam Saidov": 1,
+  "Artur Taymazov": 2,
+  "Bakhodirdzhon Sultanov": 1,
+  "Utkirbek Khaydarov": 1,
+  "Aleksandr Dokturishvili": 1,
+  "Magomed Ibragimov": 2,
+  "Anton Fokin": 1,
+  "Rishod Sobirov": 3,
+  "Abdullo Tangriyev": 1,
+  "Yekaterina Khilko": 1,
+  "Abbos Atoyev": 1,
+  "Ivan Yefremov": 1,
+  "Hasanboy Dusmatov": 2,
+  "Shakhob Zoirov": 1,
+  "Murodzhon Akhmadaliyev": 1,
+  "Fazliddin Gaybnazarov": 1,
+  "Shakhram Giyasov": 1,
+  "Bektemir Melikuziyev": 1,
+  "Rustam Tulaganov": 1,
+  "Diyorbek Urozboyev": 1,
+  "Ruslan Nurudinov": 1,
+  "Elmurat Tasmuradov": 1,
+  "Ikhtiyor Navruzov": 1,
+  "Bakhodir Jalolov": 2,
+  "Davlat Bobonov": 1,
+  "Ulugbek Rashitov": 2,
+  "Akbar Djuraev": 2,
+  "Bekzod Abdurakhmonov": 1,
+  "Abdumalik Khalokov": 1,
+  "Asadkhuja Muydinkhujaev": 1,
+  "Lazizbek Mullojonov": 1,
+  "Muzaffarbek Turoboyev": 1,
+  "Alisher Yusupov": 1,
+  "Diyora Keldiyorova": 1,
+  "Svetlana Osipova": 1,
+  "Gulomjon Abdullaev": 1,
+  "Razambek Zhamalov": 1
+ },
+ "twice": [
+  "Bakhodir Jalolov",
+  "Hasanboy Dusmatov",
+  "Ulugbek Rashitov"
+ ],
+ "GAMES": [
+  [
+   "1994 W",
+   "1994",
+   "winter"
+  ],
+  [
+   "1996 S",
+   "1996",
+   "Atlanta"
+  ],
+  [
+   "2000 S",
+   "2000",
+   "Sydney"
+  ],
+  [
+   "2004 S",
+   "2004",
+   "Athens"
+  ],
+  [
+   "2008 S",
+   "2008",
+   "Beijing"
+  ],
+  [
+   "2012 S",
+   "2012",
+   "London"
+  ],
+  [
+   "2016 S",
+   "2016",
+   "Rio"
+  ],
+  [
+   "2020 S",
+   "2020",
+   "Tokyo"
+  ],
+  [
+   "2024 S",
+   "2024",
+   "Paris"
+  ]
+ ]
+}
