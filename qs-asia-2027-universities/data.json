@@ -1,0 +1,409 @@
+{
+ "TOP": [
+  [
+   "TIIAME National Research University",
+   113,
+   103,
+   true
+  ],
+  [
+   "National University of Uzbekistan",
+   196,
+   180,
+   true
+  ],
+  [
+   "Samarkand State University",
+   215,
+   307,
+   false
+  ],
+  [
+   "Tashkent State University of Economics",
+   255,
+   274,
+   true
+  ],
+  [
+   "Tashkent State Technical University",
+   281,
+   301,
+   true
+  ],
+  [
+   "Namangan State Technical University",
+   469,
+   "951–1000",
+   false
+  ],
+  [
+   "Tashkent University of Information Technologies",
+   549,
+   557,
+   true
+  ],
+  [
+   "Tashkent State Transport University",
+   553,
+   602,
+   true
+  ],
+  [
+   "National Pedagogical University of Uzbekistan",
+   578,
+   588,
+   true
+  ],
+  [
+   "Urgench State University",
+   590,
+   632,
+   false
+  ]
+ ],
+ "BANDS": [
+  [
+   "761–800",
+   [
+    [
+     "Karshi State University",
+     false
+    ],
+    [
+     "Tashkent State Agrarian University",
+     false
+    ],
+    [
+     "Navoi State University of Mining and Technologies",
+     false
+    ]
+   ]
+  ],
+  [
+   "801–900",
+   [
+    [
+     "Bukhara State University",
+     false
+    ],
+    [
+     "Fergana State Technical University",
+     false
+    ],
+    [
+     "Fergana State University",
+     false
+    ]
+   ]
+  ],
+  [
+   "951–1000",
+   [
+    [
+     "Jizzakh Polytechnic University",
+     false
+    ],
+    [
+     "Karakalpak State University",
+     false
+    ],
+    [
+     "Tashkent State University of Oriental Studies",
+     true
+    ]
+   ]
+  ],
+  [
+   "1001–1100",
+   [
+    [
+     "Andijan State University",
+     false
+    ],
+    [
+     "Central Asian University",
+     true
+    ],
+    [
+     "Jizzakh State Pedagogical University",
+     false
+    ],
+    [
+     "Uzbekistan State World Languages University",
+     true
+    ]
+   ]
+  ],
+  [
+   "1101–1200",
+   [
+    [
+     "Gulistan State University",
+     false
+    ],
+    [
+     "Namangan State University",
+     false
+    ],
+    [
+     "Samarkand Institute of Economics and Service",
+     false
+    ],
+    [
+     "Tashkent Institute of Textile and Light Industry",
+     true
+    ]
+   ]
+  ],
+  [
+   "1201–1300",
+   [
+    [
+     "Samarkand State University of Architecture and Construction",
+     false
+    ],
+    [
+     "Termez State University",
+     false
+    ]
+   ]
+  ],
+  [
+   "1301–1400",
+   [
+    [
+     "Bukhara State Technical University",
+     false
+    ],
+    [
+     "Chirchik State Pedagogical University",
+     false
+    ],
+    [
+     "Kimyo International University in Tashkent",
+     true
+    ]
+   ]
+  ],
+  [
+   "1401–1500",
+   [
+    [
+     "Alfraganus University",
+     true
+    ],
+    [
+     "Navoi State University",
+     false
+    ],
+    [
+     "Tashkent University of Applied Sciences",
+     true
+    ]
+   ]
+  ],
+  [
+   "1501+",
+   [
+    [
+     "Bukhara State Pedagogical Institute",
+     false
+    ],
+    [
+     "Shahrisabz State Pedagogical Institute",
+     false
+    ],
+    [
+     "Termez State University of Engineering and Agrotechnologies",
+     false
+    ]
+   ]
+  ]
+ ],
+ "rest": [
+  [
+   "Karshi State University",
+   false
+  ],
+  [
+   "Tashkent State Agrarian University",
+   false
+  ],
+  [
+   "Navoi State University of Mining and Technologies",
+   false
+  ],
+  [
+   "Bukhara State University",
+   false
+  ],
+  [
+   "Fergana State Technical University",
+   false
+  ],
+  [
+   "Fergana State University",
+   false
+  ],
+  [
+   "Jizzakh Polytechnic University",
+   false
+  ],
+  [
+   "Karakalpak State University",
+   false
+  ],
+  [
+   "Tashkent State University of Oriental Studies",
+   true
+  ],
+  [
+   "Andijan State University",
+   false
+  ],
+  [
+   "Central Asian University",
+   true
+  ],
+  [
+   "Jizzakh State Pedagogical University",
+   false
+  ],
+  [
+   "Uzbekistan State World Languages University",
+   true
+  ],
+  [
+   "Gulistan State University",
+   false
+  ],
+  [
+   "Namangan State University",
+   false
+  ],
+  [
+   "Samarkand Institute of Economics and Service",
+   false
+  ],
+  [
+   "Tashkent Institute of Textile and Light Industry",
+   true
+  ],
+  [
+   "Samarkand State University of Architecture and Construction",
+   false
+  ],
+  [
+   "Termez State University",
+   false
+  ],
+  [
+   "Bukhara State Technical University",
+   false
+  ],
+  [
+   "Chirchik State Pedagogical University",
+   false
+  ],
+  [
+   "Kimyo International University in Tashkent",
+   true
+  ],
+  [
+   "Alfraganus University",
+   true
+  ],
+  [
+   "Navoi State University",
+   false
+  ],
+  [
+   "Tashkent University of Applied Sciences",
+   true
+  ],
+  [
+   "Bukhara State Pedagogical Institute",
+   false
+  ],
+  [
+   "Shahrisabz State Pedagogical Institute",
+   false
+  ],
+  [
+   "Termez State University of Engineering and Agrotechnologies",
+   false
+  ]
+ ],
+ "up": [
+  [
+   "Samarkand State University",
+   215,
+   307,
+   false
+  ],
+  [
+   "Tashkent State University of Economics",
+   255,
+   274,
+   true
+  ],
+  [
+   "Tashkent State Technical University",
+   281,
+   301,
+   true
+  ],
+  [
+   "Tashkent University of Information Technologies",
+   549,
+   557,
+   true
+  ],
+  [
+   "Tashkent State Transport University",
+   553,
+   602,
+   true
+  ],
+  [
+   "National Pedagogical University of Uzbekistan",
+   578,
+   588,
+   true
+  ],
+  [
+   "Urgench State University",
+   590,
+   632,
+   false
+  ]
+ ],
+ "down": [
+  [
+   "TIIAME National Research University",
+   113,
+   103,
+   true
+  ],
+  [
+   "National University of Uzbekistan",
+   196,
+   180,
+   true
+  ]
+ ],
+ "us": [
+  [
+   "Bukhara State Pedagogical Institute",
+   false
+  ],
+  [
+   "Shahrisabz State Pedagogical Institute",
+   false
+  ],
+  [
+   "Termez State University of Engineering and Agrotechnologies",
+   false
+  ]
+ ]
+}
