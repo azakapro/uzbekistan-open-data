@@ -1,0 +1,99 @@
+{
+ "REG": [
+  [
+   "Tashkent city",
+   872,
+   "SaaS",
+   156
+  ],
+  [
+   "Fergana",
+   135,
+   "EdTech",
+   28
+  ],
+  [
+   "Karakalpakstan",
+   112,
+   "EdTech",
+   23
+  ],
+  [
+   "Samarkand",
+   96,
+   "SaaS",
+   18
+  ],
+  [
+   "Tashkent region",
+   93,
+   "EdTech",
+   17
+  ],
+  [
+   "Kashkadarya",
+   75,
+   "E-commerce",
+   12
+  ],
+  [
+   "Bukhara",
+   59,
+   "EdTech and HealthTech",
+   8
+  ],
+  [
+   "Namangan",
+   59,
+   "SaaS",
+   8
+  ],
+  [
+   "Andijan",
+   58,
+   "EdTech",
+   10
+  ],
+  [
+   "Jizzakh",
+   51,
+   "SaaS",
+   13
+  ],
+  [
+   "Khorezm",
+   48,
+   "EdTech",
+   12
+  ],
+  [
+   "Surkhandarya",
+   35,
+   "EdTech",
+   8
+  ],
+  [
+   "Navoi",
+   34,
+   "EdTech",
+   9
+  ],
+  [
+   "Syrdarya",
+   33,
+   "EdTech",
+   7
+  ]
+ ],
+ "T_IND": {
+  "SaaS": 156,
+  "EdTech": 101,
+  "AI & ML": 82
+ },
+ "O_IND": {
+  "EdTech": 163,
+  "SaaS": 116,
+  "HealthTech & MedTech": 87,
+  "AgriTech": 53
+ }
+}
