@@ -1,0 +1,618 @@
+{
+ "MAP": {
+  "National Bank (NBU)": "NBU",
+  "Business Development Bank": "BRB",
+  "Invest Finance Bank": "InFinBank",
+  "Madad Invest Bank": "Madad Invest",
+  "Orient Finans Bank": "Orient Finans",
+  "Tayanch Bank": "Tayanch",
+  "Asia Alliance Bank": "Asia Alliance",
+  "Ipak Yuli Bank": "Ipak Yuli",
+  "KDB Bank Uzbekistan": "KDB Bank",
+  "Ziraat Bank Uzbekistan": "Ziraat Bank"
+ },
+ "assets": {
+  "NBU": 149147.909,
+  "Agrobank": 127475.004,
+  "SQB": 108510.117,
+  "Asakabank": 63029.253,
+  "Xalq Bank": 61031.379,
+  "BRB": 41960.601,
+  "Aloqabank": 37865.375,
+  "Microcreditbank": 36664.303,
+  "Turon Bank": 23526.024,
+  "Kapitalbank": 69347.93,
+  "Ipoteka Bank": 58763.887,
+  "Hamkorbank": 45627.323,
+  "Ipak Yuli": 42535.513,
+  "Orient Finans": 18978.177,
+  "TBC Bank": 13164.932,
+  "Anorbank": 18965.837,
+  "InFinBank": 18270.965,
+  "Trustbank": 23916.564,
+  "KDB Bank": 14459.621,
+  "Davr Bank": 15148.881,
+  "Asia Alliance": 12892.322,
+  "Tenge Bank": 9299.365,
+  "Octobank": 14997.302,
+  "Hayot Bank": 10985.785,
+  "Universalbank": 5566.58,
+  "Garant Bank": 6241.47,
+  "Ziraat Bank": 4226.39,
+  "APEX Bank": 6344.946,
+  "Open Bank": 1876.85,
+  "Uzum Bank": 4311.809,
+  "AVO Bank": 2115.888,
+  "Madad Invest": 889.221,
+  "Saderat": 632.007,
+  "Poytaxt Bank": 1382.462,
+  "Tayanch": 479.05
+ },
+ "rows": [
+  {
+   "bank": "NBU",
+   "app": "Milliy",
+   "assets": 149147.909,
+   "n": 78564,
+   "state": true
+  },
+  {
+   "bank": "Xalq Bank",
+   "app": "xazna",
+   "assets": 61031.379,
+   "n": 50811,
+   "state": true
+  },
+  {
+   "bank": "Asakabank",
+   "app": "Asakabank",
+   "assets": 63029.253,
+   "n": 61171,
+   "state": true
+  },
+  {
+   "bank": "SQB",
+   "app": "SQB Mobile",
+   "assets": 108510.117,
+   "n": 67225,
+   "state": true
+  },
+  {
+   "bank": "Agrobank",
+   "app": "Agrobank Mobile",
+   "assets": 127475.004,
+   "n": 21951,
+   "state": true
+  },
+  {
+   "bank": "BRB",
+   "app": "BRB",
+   "assets": 41960.601,
+   "n": 14545,
+   "state": true
+  },
+  {
+   "bank": "Turon Bank",
+   "app": "MyTuron",
+   "assets": 23526.024,
+   "n": 11875,
+   "state": true
+  },
+  {
+   "bank": "Microcreditbank",
+   "app": "Mavrid",
+   "assets": 36664.303,
+   "n": 38843,
+   "state": true
+  },
+  {
+   "bank": "Aloqabank",
+   "app": "Zoomrad",
+   "assets": 37865.375,
+   "n": 129512,
+   "state": true
+  },
+  {
+   "bank": "Poytaxt Bank",
+   "app": "Poytaxt Mobile",
+   "assets": 1382.462,
+   "n": 50,
+   "state": false
+  },
+  {
+   "bank": "InFinBank",
+   "app": "InfinBANK",
+   "assets": 18270.965,
+   "n": 15041,
+   "state": false
+  },
+  {
+   "bank": "Madad Invest",
+   "app": "mybank UZ",
+   "assets": 889.221,
+   "n": 134,
+   "state": false
+  },
+  {
+   "bank": "Davr Bank",
+   "app": "Davr Mobile 2.0",
+   "assets": 15148.881,
+   "n": 3622,
+   "state": false
+  },
+  {
+   "bank": "AVO Bank",
+   "app": "AVO",
+   "assets": 2115.888,
+   "n": 33054,
+   "state": false
+  },
+  {
+   "bank": "Orient Finans",
+   "app": "OFB",
+   "assets": 18978.177,
+   "n": 24743,
+   "state": false
+  },
+  {
+   "bank": "Tayanch",
+   "app": "Tayanch",
+   "assets": 479.05,
+   "n": 554,
+   "state": false
+  },
+  {
+   "bank": "Asia Alliance",
+   "app": "Alliance Pay",
+   "assets": 12892.322,
+   "n": 41430,
+   "state": false
+  },
+  {
+   "bank": "Ipak Yuli",
+   "app": "Ipak Yuli Mobile",
+   "assets": 42535.513,
+   "n": 355346,
+   "state": false
+  },
+  {
+   "bank": "Kapitalbank",
+   "app": "Kapitalbank",
+   "assets": 69347.93,
+   "n": 49134,
+   "state": false
+  },
+  {
+   "bank": "Trustbank",
+   "app": "Trastpay",
+   "assets": 23916.564,
+   "n": 19764,
+   "state": false
+  },
+  {
+   "bank": "Universalbank",
+   "app": "Unired",
+   "assets": 5566.58,
+   "n": 21675,
+   "state": false
+  },
+  {
+   "bank": "Octobank",
+   "app": "Octo-Mobile",
+   "assets": 14997.302,
+   "n": 13585,
+   "state": false
+  },
+  {
+   "bank": "Hamkorbank",
+   "app": "Tez",
+   "assets": 45627.323,
+   "n": 18684,
+   "state": false
+  },
+  {
+   "bank": "Garant Bank",
+   "app": "Garant bank",
+   "assets": 6241.47,
+   "n": 548,
+   "state": false
+  },
+  {
+   "bank": "TBC Bank",
+   "app": "TBC Bank Uzbekistan",
+   "assets": 13164.932,
+   "n": 799146,
+   "state": false
+  },
+  {
+   "bank": "Anorbank",
+   "app": "Anorbank",
+   "assets": 18965.837,
+   "n": 476730,
+   "state": false
+  },
+  {
+   "bank": "Uzum Bank",
+   "app": "Uzum Bank",
+   "assets": 4311.809,
+   "n": 333192,
+   "state": false
+  },
+  {
+   "bank": "Open Bank",
+   "app": "Openbank UZ",
+   "assets": 1876.85,
+   "n": 52580,
+   "state": false
+  },
+  {
+   "bank": "APEX Bank",
+   "app": "APEX",
+   "assets": 6344.946,
+   "n": 2848,
+   "state": false
+  },
+  {
+   "bank": "Hayot Bank",
+   "app": "Hayot Bank",
+   "assets": 10985.785,
+   "n": 5036,
+   "state": false
+  },
+  {
+   "bank": "Tenge Bank",
+   "app": "Tenge24",
+   "assets": 9299.365,
+   "n": 72428,
+   "state": false
+  },
+  {
+   "bank": "KDB Bank",
+   "app": "KDBUz Mobile",
+   "assets": 14459.621,
+   "n": 526,
+   "state": false
+  },
+  {
+   "bank": "Ziraat Bank",
+   "app": "Ziraat Bank Mobile",
+   "assets": 4226.39,
+   "n": 47,
+   "state": false
+  },
+  {
+   "bank": "Ipoteka Bank",
+   "app": "Ipoteka Mobile",
+   "assets": 58763.887,
+   "n": 1499,
+   "state": false
+  }
+ ],
+ "dig": [
+  {
+   "bank": "TBC Bank",
+   "app": "TBC Bank Uzbekistan",
+   "assets": 13164.932,
+   "n": 799146,
+   "state": false
+  },
+  {
+   "bank": "Anorbank",
+   "app": "Anorbank",
+   "assets": 18965.837,
+   "n": 476730,
+   "state": false
+  },
+  {
+   "bank": "Uzum Bank",
+   "app": "Uzum Bank",
+   "assets": 4311.809,
+   "n": 333192,
+   "state": false
+  }
+ ],
+ "st": [
+  {
+   "bank": "NBU",
+   "app": "Milliy",
+   "assets": 149147.909,
+   "n": 78564,
+   "state": true
+  },
+  {
+   "bank": "Xalq Bank",
+   "app": "xazna",
+   "assets": 61031.379,
+   "n": 50811,
+   "state": true
+  },
+  {
+   "bank": "Asakabank",
+   "app": "Asakabank",
+   "assets": 63029.253,
+   "n": 61171,
+   "state": true
+  },
+  {
+   "bank": "SQB",
+   "app": "SQB Mobile",
+   "assets": 108510.117,
+   "n": 67225,
+   "state": true
+  },
+  {
+   "bank": "Agrobank",
+   "app": "Agrobank Mobile",
+   "assets": 127475.004,
+   "n": 21951,
+   "state": true
+  },
+  {
+   "bank": "BRB",
+   "app": "BRB",
+   "assets": 41960.601,
+   "n": 14545,
+   "state": true
+  },
+  {
+   "bank": "Turon Bank",
+   "app": "MyTuron",
+   "assets": 23526.024,
+   "n": 11875,
+   "state": true
+  },
+  {
+   "bank": "Microcreditbank",
+   "app": "Mavrid",
+   "assets": 36664.303,
+   "n": 38843,
+   "state": true
+  },
+  {
+   "bank": "Aloqabank",
+   "app": "Zoomrad",
+   "assets": 37865.375,
+   "n": 129512,
+   "state": true
+  }
+ ],
+ "nbu": {
+  "bank": "NBU",
+  "app": "Milliy",
+  "assets": 149147.909,
+  "n": 78564,
+  "state": true
+ },
+ "tbc": {
+  "bank": "TBC Bank",
+  "app": "TBC Bank Uzbekistan",
+  "assets": 13164.932,
+  "n": 799146,
+  "state": false
+ },
+ "R": [
+  {
+   "bank": "NBU",
+   "app": "Milliy",
+   "assets": 149147.909,
+   "n": 78564,
+   "state": true
+  },
+  {
+   "bank": "Xalq Bank",
+   "app": "xazna",
+   "assets": 61031.379,
+   "n": 50811,
+   "state": true
+  },
+  {
+   "bank": "Asakabank",
+   "app": "Asakabank",
+   "assets": 63029.253,
+   "n": 61171,
+   "state": true
+  },
+  {
+   "bank": "SQB",
+   "app": "SQB Mobile",
+   "assets": 108510.117,
+   "n": 67225,
+   "state": true
+  },
+  {
+   "bank": "Agrobank",
+   "app": "Agrobank Mobile",
+   "assets": 127475.004,
+   "n": 21951,
+   "state": true
+  },
+  {
+   "bank": "BRB",
+   "app": "BRB",
+   "assets": 41960.601,
+   "n": 14545,
+   "state": true
+  },
+  {
+   "bank": "Turon Bank",
+   "app": "MyTuron",
+   "assets": 23526.024,
+   "n": 11875,
+   "state": true
+  },
+  {
+   "bank": "Microcreditbank",
+   "app": "Mavrid",
+   "assets": 36664.303,
+   "n": 38843,
+   "state": true
+  },
+  {
+   "bank": "Aloqabank",
+   "app": "Zoomrad",
+   "assets": 37865.375,
+   "n": 129512,
+   "state": true
+  },
+  {
+   "bank": "InFinBank",
+   "app": "InfinBANK",
+   "assets": 18270.965,
+   "n": 15041,
+   "state": false
+  },
+  {
+   "bank": "Davr Bank",
+   "app": "Davr Mobile 2.0",
+   "assets": 15148.881,
+   "n": 3622,
+   "state": false
+  },
+  {
+   "bank": "AVO Bank",
+   "app": "AVO",
+   "assets": 2115.888,
+   "n": 33054,
+   "state": false
+  },
+  {
+   "bank": "Orient Finans",
+   "app": "OFB",
+   "assets": 18978.177,
+   "n": 24743,
+   "state": false
+  },
+  {
+   "bank": "Asia Alliance",
+   "app": "Alliance Pay",
+   "assets": 12892.322,
+   "n": 41430,
+   "state": false
+  },
+  {
+   "bank": "Ipak Yuli",
+   "app": "Ipak Yuli Mobile",
+   "assets": 42535.513,
+   "n": 355346,
+   "state": false
+  },
+  {
+   "bank": "Kapitalbank",
+   "app": "Kapitalbank",
+   "assets": 69347.93,
+   "n": 49134,
+   "state": false
+  },
+  {
+   "bank": "Trustbank",
+   "app": "Trastpay",
+   "assets": 23916.564,
+   "n": 19764,
+   "state": false
+  },
+  {
+   "bank": "Universalbank",
+   "app": "Unired",
+   "assets": 5566.58,
+   "n": 21675,
+   "state": false
+  },
+  {
+   "bank": "Octobank",
+   "app": "Octo-Mobile",
+   "assets": 14997.302,
+   "n": 13585,
+   "state": false
+  },
+  {
+   "bank": "Hamkorbank",
+   "app": "Tez",
+   "assets": 45627.323,
+   "n": 18684,
+   "state": false
+  },
+  {
+   "bank": "TBC Bank",
+   "app": "TBC Bank Uzbekistan",
+   "assets": 13164.932,
+   "n": 799146,
+   "state": false
+  },
+  {
+   "bank": "Anorbank",
+   "app": "Anorbank",
+   "assets": 18965.837,
+   "n": 476730,
+   "state": false
+  },
+  {
+   "bank": "Uzum Bank",
+   "app": "Uzum Bank",
+   "assets": 4311.809,
+   "n": 333192,
+   "state": false
+  },
+  {
+   "bank": "Open Bank",
+   "app": "Openbank UZ",
+   "assets": 1876.85,
+   "n": 52580,
+   "state": false
+  },
+  {
+   "bank": "APEX Bank",
+   "app": "APEX",
+   "assets": 6344.946,
+   "n": 2848,
+   "state": false
+  },
+  {
+   "bank": "Hayot Bank",
+   "app": "Hayot Bank",
+   "assets": 10985.785,
+   "n": 5036,
+   "state": false
+  },
+  {
+   "bank": "Tenge Bank",
+   "app": "Tenge24",
+   "assets": 9299.365,
+   "n": 72428,
+   "state": false
+  },
+  {
+   "bank": "Ipoteka Bank",
+   "app": "Ipoteka Mobile",
+   "assets": 58763.887,
+   "n": 1499,
+   "state": false
+  }
+ ],
+ "OFF": {
+  "Xalq Bank": [
+   0.92,
+   0.9,
+   "right"
+  ],
+  "Asakabank": [
+   0.92,
+   1.1,
+   "right"
+  ],
+  "Kapitalbank": [
+   1.09,
+   0.93,
+   "left"
+  ],
+  "Octobank": [
+   0.92,
+   0.95,
+   "right"
+  ],
+  "InFinBank": [
+   1.09,
+   1.04,
+   "left"
+  ]
+ }
+}
