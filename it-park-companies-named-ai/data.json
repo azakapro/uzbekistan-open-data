@@ -1,0 +1,554 @@
+{
+ "IT_BY_YEAR": {
+  "2017": 54,
+  "2018": 47,
+  "2019": 32,
+  "2020": 69,
+  "2021": 83,
+  "2022": 322,
+  "2023": 342,
+  "2024": 564,
+  "2025": 883,
+  "2026": 1908
+ },
+ "IT_AI_BY_YEAR": {
+  "2021": 1,
+  "2022": 2,
+  "2023": 2,
+  "2024": 9,
+  "2025": 25,
+  "2026": 71
+ },
+ "IT_WORDS": [
+  [
+   "IT",
+   245
+  ],
+  [
+   "GROUP",
+   207
+  ],
+  [
+   "SOLUTIONS",
+   151
+  ],
+  [
+   "TECH",
+   140
+  ],
+  [
+   "SOFT",
+   110
+  ],
+  [
+   "AI",
+   110
+  ],
+  [
+   "DIGITAL",
+   75
+  ],
+  [
+   "ACADEMY",
+   69
+  ],
+  [
+   "SOFTWARE",
+   59
+  ],
+  [
+   "SYSTEMS",
+   58
+  ],
+  [
+   "TECHNOLOGIES",
+   56
+  ],
+  [
+   "TEAM",
+   56
+  ],
+  [
+   "LOGISTICS",
+   50
+  ],
+  [
+   "GLOBAL",
+   49
+  ],
+  [
+   "TECHNOLOGY",
+   48
+  ],
+  [
+   "LABS",
+   44
+  ],
+  [
+   "LAB",
+   41
+  ],
+  [
+   "GAMES",
+   39
+  ],
+  [
+   "DATA",
+   34
+  ],
+  [
+   "SMART",
+   34
+  ],
+  [
+   "DISPATCH",
+   33
+  ],
+  [
+   "TRUCKING",
+   25
+  ]
+ ],
+ "IT_AI": [
+  [
+   "2021-10",
+   "ROBOTIC-AI"
+  ],
+  [
+   "2022-01",
+   "AI IMPLEMENTATION GROUP"
+  ],
+  [
+   "2022-09",
+   "ZYPL-AI"
+  ],
+  [
+   "2023-11",
+   "AI-BROK"
+  ],
+  [
+   "2023-12",
+   "STATMIND AI SOLUTIONS"
+  ],
+  [
+   "2024-04",
+   "REALSOFT AI"
+  ],
+  [
+   "2024-05",
+   "HUMBLE BEE AI"
+  ],
+  [
+   "2024-07",
+   "AI FREELANCING"
+  ],
+  [
+   "2024-08",
+   "AI CHIM GROUP"
+  ],
+  [
+   "2024-09",
+   "VIBE AI"
+  ],
+  [
+   "2024-11",
+   "TDI AI"
+  ],
+  [
+   "2024-11",
+   "DRIVELENS AI"
+  ],
+  [
+   "2024-12",
+   "AI FUSION GPT"
+  ],
+  [
+   "2024-12",
+   "TRAILBLAZED AI"
+  ],
+  [
+   "2025-01",
+   "AI TECH"
+  ],
+  [
+   "2025-02",
+   "WIDER AI"
+  ],
+  [
+   "2025-02",
+   "KARMON AI"
+  ],
+  [
+   "2025-04",
+   "AI MEDIA HUB"
+  ],
+  [
+   "2025-05",
+   "SOTA-AI"
+  ],
+  [
+   "2025-05",
+   "ROBIQ AI"
+  ],
+  [
+   "2025-07",
+   "FUELBACK AI"
+  ],
+  [
+   "2025-07",
+   "INTER HR AI"
+  ],
+  [
+   "2025-08",
+   "1ZIYO-AI"
+  ],
+  [
+   "2025-08",
+   "XARID-AI"
+  ],
+  [
+   "2025-08",
+   "ALGORITHM AI"
+  ],
+  [
+   "2025-08",
+   "AI DEVELOPMENT GENERATION"
+  ],
+  [
+   "2025-09",
+   "ATEX AI"
+  ],
+  [
+   "2025-09",
+   "SINO AI TECHNOLOGIES"
+  ],
+  [
+   "2025-09",
+   "SYNCALL AI"
+  ],
+  [
+   "2025-09",
+   "BUSINESS ROBOTS AI"
+  ],
+  [
+   "2025-10",
+   "CORE AI"
+  ],
+  [
+   "2025-10",
+   "ZERO AI AUTOMATION PLATFORM"
+  ],
+  [
+   "2025-10",
+   "YLLO AI"
+  ],
+  [
+   "2025-11",
+   "AI STATION"
+  ],
+  [
+   "2025-11",
+   "UZINFOCOM AI LABS"
+  ],
+  [
+   "2025-11",
+   "AI DEV"
+  ],
+  [
+   "2025-11",
+   "HISOBCHI AI LAB"
+  ],
+  [
+   "2025-12",
+   "AILAN AI"
+  ],
+  [
+   "2025-12",
+   "HELIO AI TECH"
+  ],
+  [
+   "2026-01",
+   "OCEAN AI TECH SERVICES"
+  ],
+  [
+   "2026-02",
+   "STELLAR AI LAB"
+  ],
+  [
+   "2026-02",
+   "AI SOLUTIONS HUB"
+  ],
+  [
+   "2026-02",
+   "RENVEL AI"
+  ],
+  [
+   "2026-03",
+   "DOBEK AI"
+  ],
+  [
+   "2026-03",
+   "AQLION AI GROUP"
+  ],
+  [
+   "2026-03",
+   "GRUSTINA AI"
+  ],
+  [
+   "2026-04",
+   "VIA AI LAB"
+  ],
+  [
+   "2026-04",
+   "MED TRAINING AI"
+  ],
+  [
+   "2026-04",
+   "PAYMENT TECH AI"
+  ],
+  [
+   "2026-04",
+   "SINUS AI"
+  ],
+  [
+   "2026-04",
+   "AI KRAFT"
+  ],
+  [
+   "2026-04",
+   "ORIF AI"
+  ],
+  [
+   "2026-04",
+   "TAIN-AI"
+  ],
+  [
+   "2026-04",
+   "AIZAR AI GROUP"
+  ],
+  [
+   "2026-04",
+   "AI CENTER"
+  ],
+  [
+   "2026-04",
+   "VECTOR AI"
+  ],
+  [
+   "2026-04",
+   "NEXT STORM AI"
+  ],
+  [
+   "2026-04",
+   "SHAMOL DIGITAL AI"
+  ],
+  [
+   "2026-05",
+   "WAKIL AI"
+  ],
+  [
+   "2026-05",
+   "QUBE AI"
+  ],
+  [
+   "2026-06",
+   "UNITLAB AI"
+  ],
+  [
+   "2026-06",
+   "ILBIRS AI LAB"
+  ],
+  [
+   "2026-06",
+   "VOICETECH AI"
+  ],
+  [
+   "2026-06",
+   "MEDOL AI LAB"
+  ],
+  [
+   "2026-06",
+   "EPS THREE AI"
+  ],
+  [
+   "2026-06",
+   "COGNITIVE AI"
+  ],
+  [
+   "2026-06",
+   "AI SAHIB HR SERVICES"
+  ],
+  [
+   "2026-06",
+   "BHGROUP AI"
+  ],
+  [
+   "2026-06",
+   "GIVON AI"
+  ],
+  [
+   "2026-06",
+   "RAQAM AI SOLUTIONS"
+  ],
+  [
+   "2026-06",
+   "SYNPLITY AI"
+  ],
+  [
+   "2026-06",
+   "NEBULA AI HUB"
+  ],
+  [
+   "2026-06",
+   "ZEHN AI"
+  ],
+  [
+   "2026-06",
+   "VELETOR AI"
+  ],
+  [
+   "2026-07",
+   "MEDONE AI"
+  ],
+  [
+   "2026-07",
+   "PLASMA AI SOLUTIONS"
+  ],
+  [
+   "2026-07",
+   "BAHA AI"
+  ],
+  [
+   "2026-07",
+   "PAYZOR AI"
+  ],
+  [
+   "2026-07",
+   "AI FOR CARE"
+  ],
+  [
+   "2026-07",
+   "DUBLYAJ AI"
+  ],
+  [
+   "2026-07",
+   "MARKET CARD AI GROUP"
+  ],
+  [
+   "2026-08",
+   "AI LEGAL TECHNOLOGY"
+  ],
+  [
+   "2026-08",
+   "AI-INTEGRA NUKUS"
+  ],
+  [
+   "2026-08",
+   "APPGRADE AI"
+  ],
+  [
+   "2026-08",
+   "LIGHT SOLUTIONS AI LAB"
+  ],
+  [
+   "2026-08",
+   "LUWO AI"
+  ],
+  [
+   "2026-08",
+   "CONVERS AI"
+  ],
+  [
+   "2026-09",
+   "NEWA AI GROUP LIMITED"
+  ],
+  [
+   "2026-09",
+   "TAX AI"
+  ],
+  [
+   "2026-09",
+   "AI CAPITAL FACTORY"
+  ],
+  [
+   "2026-09",
+   "ANODEC AI"
+  ],
+  [
+   "2026-09",
+   "ANORX AI"
+  ],
+  [
+   "2026-09",
+   "TEMURID AI INNOVATIONS"
+  ],
+  [
+   "2026-09",
+   "AI STATION VENTURES"
+  ],
+  [
+   "2026-09",
+   "REVEO AI"
+  ],
+  [
+   "2026-09",
+   "AI-FRONTIER"
+  ],
+  [
+   "2026-09",
+   "TOP-AI"
+  ],
+  [
+   "2026-09",
+   "BITIMCHI AI"
+  ],
+  [
+   "2026-10",
+   "BRAVE SPACE AI"
+  ],
+  [
+   "2026-10",
+   "AI VOICE FINANCE"
+  ],
+  [
+   "2026-10",
+   "PFC AI"
+  ],
+  [
+   "2026-10",
+   "AVM AI"
+  ],
+  [
+   "2026-10",
+   "UNIKA AI SOLUTIONS"
+  ],
+  [
+   "2026-10",
+   "LEADVEX AI"
+  ],
+  [
+   "2026-10",
+   "AJENTIS AI"
+  ],
+  [
+   "2026-11",
+   "VEO MOTION AI"
+  ],
+  [
+   "2026-11",
+   "PILOT AI SYSTEMS"
+  ],
+  [
+   "2026-11",
+   "AI LOGISTICS ERA"
+  ],
+  [
+   "2026-11",
+   "SINGULARITY AI SOLUTIONS"
+  ],
+  [
+   "2026-11",
+   "USTADIA AI"
+  ]
+ ]
+}
