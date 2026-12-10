@@ -1,0 +1,238 @@
+{
+ "A": [
+  [
+   "Uzum Market",
+   "S"
+  ],
+  [
+   "Uzum Bank",
+   "F"
+  ],
+  [
+   "Listee",
+   ""
+  ],
+  [
+   "ReelShort",
+   ""
+  ],
+  [
+   "DramaWave",
+   ""
+  ],
+  [
+   "Threads",
+   ""
+  ],
+  [
+   "Claude",
+   "A"
+  ],
+  [
+   "AI Catch",
+   "A"
+  ],
+  [
+   "MyGov",
+   "G"
+  ],
+  [
+   "CapCut",
+   ""
+  ],
+  [
+   "Zili",
+   ""
+  ],
+  [
+   "WB Taxi",
+   ""
+  ],
+  [
+   "ChatGPT",
+   "A"
+  ],
+  [
+   "payme",
+   "F"
+  ],
+  [
+   "VPN - Fast & Secure VPN",
+   "V"
+  ],
+  [
+   "Yandex Go",
+   ""
+  ],
+  [
+   "TBC Bank Uzbekistan",
+   "F"
+  ],
+  [
+   "Click SuperApp",
+   "F"
+  ],
+  [
+   "Soliq",
+   "G"
+  ],
+  [
+   "VPNIFY",
+   "V"
+  ],
+  [
+   "Google Maps",
+   ""
+  ],
+  [
+   "Gmail",
+   ""
+  ],
+  [
+   "Fasten",
+   ""
+  ],
+  [
+   "Alif",
+   "F"
+  ],
+  [
+   "WhatsApp",
+   ""
+  ],
+  [
+   "Google",
+   ""
+  ],
+  [
+   "JanaTube",
+   ""
+  ],
+  [
+   "Dona",
+   "S"
+  ],
+  [
+   "Themie",
+   ""
+  ],
+  [
+   "Alif Shop",
+   "S"
+  ],
+  [
+   "Korona",
+   "F"
+  ],
+  [
+   "Paynet",
+   "F"
+  ],
+  [
+   "OneID",
+   "G"
+  ],
+  [
+   "aka",
+   ""
+  ],
+  [
+   "Pinduoduo",
+   "S"
+  ],
+  [
+   "TikTok",
+   ""
+  ],
+  [
+   "Google Gemini",
+   "A"
+  ],
+  [
+   "Blackmagic Camera",
+   ""
+  ],
+  [
+   "OLX.uz",
+   "S"
+  ],
+  [
+   "OZON",
+   "S"
+  ],
+  [
+   "Capuz",
+   ""
+  ],
+  [
+   "xazna",
+   "F"
+  ],
+  [
+   "Quran Widgets",
+   ""
+  ],
+  [
+   "Edits",
+   ""
+  ],
+  [
+   "Ucell",
+   ""
+  ],
+  [
+   "Facebook",
+   ""
+  ],
+  [
+   "Anorbank",
+   "F"
+  ],
+  [
+   "EVOS.UZ",
+   ""
+  ],
+  [
+   "Avtoelon",
+   "S"
+  ],
+  [
+   "Thunder VPN",
+   "V"
+  ]
+ ],
+ "G": {
+  "F": [
+   "money",
+   "#4ADE80"
+  ],
+  "S": [
+   "shopping",
+   "#FACC15"
+  ],
+  "A": [
+   "AI",
+   "#C084FC"
+  ],
+  "G": [
+   "state service",
+   "#60A5FA"
+  ],
+  "V": [
+   "VPN",
+   "#FB923C"
+  ],
+  "": [
+   "",
+   "#5E6C86"
+  ]
+ },
+ "cnt": {
+  "F": 9,
+  "S": 7,
+  "A": 4,
+  "G": 3,
+  "V": 3,
+  "": 24
+ }
+}
