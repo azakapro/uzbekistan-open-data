@@ -1,0 +1,96 @@
+{
+ "TOP": [
+  [
+   "Garment sewer",
+   247,
+   8989,
+   2000000,
+   true
+  ],
+  [
+   "Auxiliary worker",
+   552,
+   5292,
+   2000000,
+   false
+  ],
+  [
+   "Sewer",
+   97,
+   4427,
+   2000000,
+   true
+  ],
+  [
+   "Unskilled worker, building sites",
+   77,
+   3659,
+   2500000,
+   false
+  ],
+  [
+   "Stoker (boiler rooms)",
+   754,
+   3524,
+   1360000,
+   false
+  ],
+  [
+   "Spinner",
+   44,
+   2089,
+   2100000,
+   false
+  ],
+  [
+   "Concrete worker",
+   77,
+   1652,
+   3000000,
+   false
+  ],
+  [
+   "Sewer, other goods",
+   62,
+   1593,
+   2000000,
+   true
+  ],
+  [
+   "General labourer",
+   102,
+   1519,
+   2000000,
+   false
+  ],
+  [
+   "Packer",
+   104,
+   1502,
+   2400000,
+   false
+  ]
+ ],
+ "EXP": {
+  "none": [
+   8845,
+   60852
+  ],
+  "<1": [
+   2517,
+   11603
+  ],
+  "1-3": [
+   2109,
+   8381
+  ],
+  "3-5": [
+   581,
+   2114
+  ],
+  "5+": [
+   347,
+   1409
+  ]
+ }
+}
