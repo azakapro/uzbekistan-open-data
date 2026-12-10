@@ -1,0 +1,37 @@
+{
+ "IND": {
+  "SaaS": 272,
+  "EdTech": 264,
+  "HealthTech & MedTech": 151,
+  "AI & ML": 146,
+  "E-commerce & Retail Tech": 133,
+  "FinTech": 86,
+  "AgriTech": 75,
+  "Travel & Tourism": 66,
+  "Logistics & Supply Chain": 56,
+  "Social Media & Networking": 56,
+  "ClimateTech": 50,
+  "Gaming & Entertainment": 48,
+  "PropTech": 47,
+  "HRTech": 43,
+  "Cybersecurity & Public Safety": 43,
+  "Marketing & AdTech": 42,
+  "BI & Analytics": 36,
+  "Energy": 33,
+  "LegalTech": 31,
+  "AdTech": 28,
+  "GovTech": 20,
+  "WaterTech": 19,
+  "Pharma": 10,
+  "InsurTech": 5
+ },
+ "STAGE": {
+  "idea": 493,
+  "pre_seed": 866,
+  "seed": 281,
+  "pre_a": 77,
+  "a": 26,
+  "pre_b": 16,
+  "none": 1
+ }
+}
