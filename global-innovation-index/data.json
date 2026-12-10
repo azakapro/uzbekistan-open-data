@@ -1,0 +1,192 @@
+{
+ "GII": {
+  "rank": 77,
+  "of": 139,
+  "inputs": 68,
+  "outputs": 78,
+  "ci": [
+   65,
+   79
+  ],
+  "income_rank": [
+   8,
+   36
+  ],
+  "region_rank": [
+   4,
+   11
+  ]
+ },
+ "GII_HIST": [
+  [
+   2020,
+   93
+  ],
+  [
+   2021,
+   86
+  ],
+  [
+   2022,
+   82
+  ],
+  [
+   2023,
+   82
+  ],
+  [
+   2024,
+   83
+  ],
+  [
+   2025,
+   79
+  ],
+  [
+   2026,
+   77
+  ]
+ ],
+ "GII_PILLARS": [
+  [
+   "Institutions",
+   57
+  ],
+  [
+   "Knowledge and technology outputs",
+   62
+  ],
+  [
+   "Market sophistication",
+   69
+  ],
+  [
+   "Human capital and research",
+   70
+  ],
+  [
+   "Infrastructure",
+   71
+  ],
+  [
+   "Business sophistication",
+   81
+  ],
+  [
+   "Creative outputs",
+   96
+  ]
+ ],
+ "GII_STRONG": [
+  [
+   2,
+   "Graduates in science and engineering, %"
+  ],
+  [
+   3,
+   "Entrepreneurship policies and culture"
+  ],
+  [
+   4,
+   "Finance for startups and scaleups"
+  ],
+  [
+   7,
+   "Labor productivity growth, %"
+  ],
+  [
+   12,
+   "Gross capital formation, % GDP"
+  ],
+  [
+   14,
+   "Utility models by origin / bn PPP$ GDP"
+  ],
+  [
+   22,
+   "ISO 14001 environment / bn PPP$ GDP"
+  ],
+  [
+   25,
+   "Expenditure on education, % GDP"
+  ],
+  [
+   27,
+   "High-tech imports, % total trade"
+  ],
+  [
+   29,
+   "Pupil-teacher ratio, secondary"
+  ]
+ ],
+ "GII_WEAK": [
+  [
+   46,
+   "Global corporate R&D investors, top 3"
+  ],
+  [
+   58,
+   "Entertainment and media market / th pop. 15-69"
+  ],
+  [
+   78,
+   "Research talent, % in businesses"
+  ],
+  [
+   81,
+   "PISA scales in reading, maths and science"
+  ],
+  [
+   91,
+   "University-industry & international engagement"
+  ],
+  [
+   98,
+   "Patent families / bn PPP$ GDP"
+  ],
+  [
+   99,
+   "Gross expenditure on R&D, % GDP"
+  ],
+  [
+   103,
+   "Aviation import dwell time"
+  ],
+  [
+   115,
+   "GDP / unit of energy use"
+  ],
+  [
+   117,
+   "Software spending, % GDP"
+  ],
+  [
+   118,
+   "Low-carbon energy use, %"
+  ]
+ ],
+ "GII_VALUES": {
+  "stem_grads_pct": 36.76,
+  "rd_pct_gdp": 0.1,
+  "researchers_fte_per_mn": 639.54,
+  "edu_pct_gdp": 5.47
+ },
+ "GII_CA_2026": [
+  [
+   "Kazakhstan",
+   73
+  ],
+  [
+   "Uzbekistan",
+   77
+  ],
+  [
+   "Kyrgyzstan",
+   92
+  ],
+  [
+   "Tajikistan",
+   112
+  ]
+ ]
+}
