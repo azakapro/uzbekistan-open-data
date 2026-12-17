@@ -1,0 +1,82 @@
+{
+ "wins": {
+  "Ucell": 3,
+  "UZTELECOM": 2,
+  "Beeline": 2,
+  "Mobiuz": 0
+ },
+ "rows": [
+  {
+   "measure": "Download speed",
+   "unit": "Mbps",
+   "Beeline": "21.6",
+   "Mobiuz": "19.6",
+   "Ucell": "22.9",
+   "UZTELECOM": "20.2",
+   "winner": "Ucell"
+  },
+  {
+   "measure": "Upload speed",
+   "unit": "Mbps",
+   "Beeline": "8.4",
+   "Mobiuz": "6.3",
+   "Ucell": "7.8",
+   "UZTELECOM": "7.9",
+   "winner": "Beeline"
+  },
+  {
+   "measure": "Video experience",
+   "unit": "0-100 points",
+   "Beeline": "57.7",
+   "Mobiuz": "58.2",
+   "Ucell": "57.5",
+   "UZTELECOM": "57.0",
+   "winner": "All four (joint)"
+  },
+  {
+   "measure": "Games experience",
+   "unit": "0-100 points",
+   "Beeline": "43.8",
+   "Mobiuz": "34.5",
+   "Ucell": "35.6",
+   "UZTELECOM": "35.7",
+   "winner": "Beeline"
+  },
+  {
+   "measure": "Coverage experience",
+   "unit": "0-10 points",
+   "Beeline": "5.0",
+   "Mobiuz": "4.8",
+   "Ucell": "6.5",
+   "UZTELECOM": "7.2",
+   "winner": "UZTELECOM"
+  },
+  {
+   "measure": "Time on network",
+   "unit": "% of time",
+   "Beeline": "97.1",
+   "Mobiuz": "95.5",
+   "Ucell": "97.3",
+   "UZTELECOM": "98.3",
+   "winner": "UZTELECOM"
+  },
+  {
+   "measure": "Consistent quality",
+   "unit": "% of tests",
+   "Beeline": "12.4",
+   "Mobiuz": "27.0",
+   "Ucell": "28.0",
+   "UZTELECOM": "22.8",
+   "winner": "Ucell"
+  },
+  {
+   "measure": "Reliability experience",
+   "unit": "100-1000 points",
+   "Beeline": "750",
+   "Mobiuz": "756",
+   "Ucell": "770",
+   "UZTELECOM": "743",
+   "winner": "Ucell"
+  }
+ ]
+}

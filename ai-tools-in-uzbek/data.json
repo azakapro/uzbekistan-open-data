@@ -1,0 +1,114 @@
+{
+ "items": [
+  {
+   "group": "Translation",
+   "product": "Tilmoch",
+   "maker": "Tilmoch (Tashkent)",
+   "made_in_uzbekistan": "yes",
+   "what_it_does": "Translator: text, files and audio",
+   "evidence": "tilmoch.ai/uz/translator: 16 languages, Russian-Uzbek by default",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "group": "Translation",
+   "product": "Google Translate",
+   "maker": "Google",
+   "made_in_uzbekistan": "no",
+   "what_it_does": "Translator",
+   "evidence": "translate.google.com en->uz returned 'Salom, dunyo'",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "group": "Translation",
+   "product": "Yandex Translate",
+   "maker": "Yandex",
+   "made_in_uzbekistan": "no",
+   "what_it_does": "Translator",
+   "evidence": "translate.yandex.com en->uz returned 'Salom dunyo'",
+   "checked_on": "2026-12-17"
+  }
+ ],
+ "rows": [
+  {
+   "group": "Chat and assistants",
+   "product": "Gemini",
+   "maker": "Google",
+   "made_in_uzbekistan": "no",
+   "what_it_does": "Chat assistant",
+   "evidence": "Gemini Apps help page lists Uzbek among supported languages (support.google.com/gemini/answer/13575153); Uzbek support announced by the Ministry of Digital Technologies, Nov 2025",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "group": "Chat and assistants",
+   "product": "Alice (Alisa)",
+   "maker": "Yandex",
+   "made_in_uzbekistan": "no",
+   "what_it_does": "Voice assistant on Yandex smart speakers",
+   "evidence": "Yandex Uzbekistan launched Uzbek + Russian mode on smart speakers, Sep 2025 (uzdaily.uz, kursiv.media)",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "group": "Chat and assistants",
+   "product": "Lola",
+   "maker": "TBC Bank",
+   "made_in_uzbekistan": "no",
+   "what_it_does": "Assistant inside the TBC Bank app",
+   "evidence": "TBC Uzbekistan press release, Apr 2026: text in Uzbek and Russian",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "group": "Voice",
+   "product": "Kotib AI",
+   "maker": "Kotib AI (Tashkent)",
+   "made_in_uzbekistan": "yes",
+   "what_it_does": "Speech to text, voice agents, call analytics",
+   "evidence": "kotib.ai: 6 languages incl. Uzbek and Karakalpak, Try it section",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "group": "Voice",
+   "product": "Aisha",
+   "maker": "Aisha AI / VoiceLab (Tashkent)",
+   "made_in_uzbekistan": "yes",
+   "what_it_does": "Speech to text, text to speech, voice agents",
+   "evidence": "aisha.group: built in Tashkent for Uzbek, free start",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "group": "Voice",
+   "product": "UzbekVoice AI",
+   "maker": "UzbekVoice AI (Uzbekistan)",
+   "made_in_uzbekistan": "yes",
+   "what_it_does": "Speech to text and text to speech",
+   "evidence": "uzbekvoice.ai: first Uzbek speech recognition and synthesis system, demo",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "group": "Translation",
+   "product": "Tilmoch",
+   "maker": "Tilmoch (Tashkent)",
+   "made_in_uzbekistan": "yes",
+   "what_it_does": "Translator: text, files and audio",
+   "evidence": "tilmoch.ai/uz/translator: 16 languages, Russian-Uzbek by default",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "group": "Translation",
+   "product": "Google Translate",
+   "maker": "Google",
+   "made_in_uzbekistan": "no",
+   "what_it_does": "Translator",
+   "evidence": "translate.google.com en->uz returned 'Salom, dunyo'",
+   "checked_on": "2026-12-17"
+  },
+  {
+   "group": "Translation",
+   "product": "Yandex Translate",
+   "maker": "Yandex",
+   "made_in_uzbekistan": "no",
+   "what_it_does": "Translator",
+   "evidence": "translate.yandex.com en->uz returned 'Salom dunyo'",
+   "checked_on": "2026-12-17"
+  }
+ ]
+}

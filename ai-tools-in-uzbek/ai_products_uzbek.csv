@@ -1,0 +1,10 @@
+group,product,maker,made_in_uzbekistan,what_it_does,evidence,checked_on
+Chat and assistants,Gemini,Google,no,Chat assistant,"Gemini Apps help page lists Uzbek among supported languages (support.google.com/gemini/answer/13575153); Uzbek support announced by the Ministry of Digital Technologies, Nov 2025",2026-12-17
+Chat and assistants,Alice (Alisa),Yandex,no,Voice assistant on Yandex smart speakers,"Yandex Uzbekistan launched Uzbek + Russian mode on smart speakers, Sep 2025 (uzdaily.uz, kursiv.media)",2026-12-17
+Chat and assistants,Lola,TBC Bank,no,Assistant inside the TBC Bank app,"TBC Uzbekistan press release, Apr 2026: text in Uzbek and Russian",2026-12-17
+Voice,Kotib AI,Kotib AI (Tashkent),yes,"Speech to text, voice agents, call analytics","kotib.ai: 6 languages incl. Uzbek and Karakalpak, Try it section",2026-12-17
+Voice,Aisha,Aisha AI / VoiceLab (Tashkent),yes,"Speech to text, text to speech, voice agents","aisha.group: built in Tashkent for Uzbek, free start",2026-12-17
+Voice,UzbekVoice AI,UzbekVoice AI (Uzbekistan),yes,Speech to text and text to speech,"uzbekvoice.ai: first Uzbek speech recognition and synthesis system, demo",2026-12-17
+Translation,Tilmoch,Tilmoch (Tashkent),yes,"Translator: text, files and audio","tilmoch.ai/uz/translator: 16 languages, Russian-Uzbek by default",2026-12-17
+Translation,Google Translate,Google,no,Translator,"translate.google.com en->uz returned 'Salom, dunyo'",2026-12-17
+Translation,Yandex Translate,Yandex,no,Translator,"translate.yandex.com en->uz returned 'Salom dunyo'",2026-12-17
