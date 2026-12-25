@@ -1,0 +1,97 @@
+iata,city,country,lat,lon
+KBL,Kabul,Afghanistan,34.57,69.21
+EVN,Yerevan,Armenia,40.15,44.40
+GYD,Baku,Azerbaijan,40.47,50.05
+MSQ,Minsk,Belarus,53.88,28.03
+PEK,Beijing,China,40.08,116.58
+PKX,Beijing Daxing,China,39.51,116.41
+TFU,Chengdu,China,30.31,104.44
+CAN,Guangzhou,China,23.39,113.30
+HGH,Hangzhou,China,30.23,120.43
+SYX,Sanya,China,18.30,109.41
+PVG,Shanghai,China,31.14,121.81
+URC,Urumqi,China,43.91,87.47
+XIY,Xi'an,China,34.45,108.75
+SSH,Sharm el-Sheikh,Egypt,27.98,34.39
+CDG,Paris,France,49.01,2.55
+BUS,Batumi,Georgia,41.61,41.60
+TBS,Tbilisi,Georgia,41.67,44.95
+FRA,Frankfurt,Germany,50.04,8.56
+MUC,Munich,Germany,48.35,11.79
+HYD,Hyderabad,India,17.24,78.43
+DEL,New Delhi,India,28.56,77.10
+TLV,Tel Aviv,Israel,32.01,34.89
+MXP,Milan,Italy,45.63,8.72
+FCO,Rome,Italy,41.80,12.25
+NRT,Tokyo,Japan,35.77,140.39
+AMM,Amman,Jordan,31.72,35.99
+ALA,Almaty,Kazakhstan,43.35,77.04
+NQZ,Astana,Kazakhstan,51.02,71.47
+KSN,Kostanay,Kazakhstan,53.21,63.55
+BSZ,Bishkek,Kyrgyzstan,43.06,74.48
+OSS,Osh,Kyrgyzstan,40.61,72.79
+IKU,Tamchy,Kyrgyzstan,42.59,76.71
+RIX,Riga,Latvia,56.92,23.97
+KUL,Kuala Lumpur,Malaysia,2.75,101.71
+MLE,Male,Maldives,4.19,73.53
+MCT,Muscat,Oman,23.59,58.28
+ISB,Islamabad,Pakistan,33.55,72.83
+KHI,Karachi,Pakistan,24.91,67.16
+LHE,Lahore,Pakistan,31.52,74.40
+WAW,Warsaw,Poland,52.17,20.97
+DOH,Doha,Qatar,25.27,51.61
+CEK,Chelyabinsk,Russia,55.31,61.50
+GRV,Grozny,Russia,43.30,45.78
+IKT,Irkutsk,Russia,52.27,104.39
+KZN,Kazan,Russia,55.61,49.28
+KHV,Khabarovsk,Russia,48.53,135.19
+KRR,Krasnodar,Russia,45.03,39.17
+KJA,Krasnoyarsk,Russia,56.17,92.49
+MCX,Makhachkala,Russia,42.82,47.65
+MRV,Mineralnye Vody,Russia,44.23,43.08
+DME,Moscow Domodedovo,Russia,55.41,37.90
+SVO,Moscow Sheremetyevo,Russia,55.97,37.41
+VKO,Moscow Vnukovo,Russia,55.59,37.27
+ZIA,Moscow Zhukovsky,Russia,55.55,38.15
+NJC,Nizhnevartovsk,Russia,60.95,76.48
+GOJ,Nizhny Novgorod,Russia,56.23,43.78
+OVB,Novosibirsk,Russia,55.01,82.65
+OMS,Omsk,Russia,54.97,73.31
+PEE,Perm,Russia,57.91,56.02
+LED,Saint Petersburg,Russia,59.80,30.26
+KUF,Samara,Russia,53.50,50.16
+AER,Sochi,Russia,43.45,39.96
+SGC,Surgut,Russia,61.34,73.40
+TJM,Tyumen,Russia,57.19,65.32
+UFA,Ufa,Russia,54.56,55.87
+VVO,Vladivostok,Russia,43.40,132.15
+SVX,Yekaterinburg,Russia,56.74,60.80
+JED,Jeddah,Saudi Arabia,21.68,39.16
+MED,Medina,Saudi Arabia,24.55,39.71
+ICN,Seoul,South Korea,37.46,126.44
+HRI,Hambantota,Sri Lanka,6.28,81.12
+DYU,Dushanbe,Tajikistan,38.54,68.83
+BKK,Bangkok,Thailand,13.69,100.75
+HKT,Phuket,Thailand,8.11,98.32
+ESB,Ankara,Turkey,40.13,32.99
+IST,Istanbul,Turkey,41.28,28.75
+ADB,Izmir,Turkey,38.29,27.16
+AUH,Abu Dhabi,United Arab Emirates,24.43,54.65
+DXB,Dubai,United Arab Emirates,25.25,55.36
+DWC,Dubai Jebel Ali,United Arab Emirates,24.90,55.16
+SHJ,Sharjah,United Arab Emirates,25.33,55.52
+LGW,London Gatwick,United Kingdom,51.15,-0.18
+LHR,London Heathrow,United Kingdom,51.47,-0.45
+JFK,New York,United States,40.64,-73.78
+PQC,Phu Quoc,Vietnam,10.17,103.99
+AZN,Andijan,Uzbekistan,40.73,72.29
+BHK,Bukhara,Uzbekistan,39.78,64.48
+FEG,Fergana,Uzbekistan,40.36,71.75
+KSQ,Karshi,Uzbekistan,38.83,65.92
+NMA,Namangan,Uzbekistan,40.98,71.56
+NVI,Navoi,Uzbekistan,40.12,65.17
+NCU,Nukus,Uzbekistan,42.49,59.62
+SKD,Samarkand,Uzbekistan,39.70,66.98
+IYO,Sariosiyo,Uzbekistan,38.42,67.94
+TMJ,Termez,Uzbekistan,37.29,67.31
+UGC,Urgench,Uzbekistan,41.58,60.64
