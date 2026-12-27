@@ -1,6 +1,6 @@
 # Women in Uzbekistan live 2.9 years longer than men: 77.9 years against 75.0.
 
-Post on LinkedIn, 30 Jan 2027.
+Post on LinkedIn, 22 Jan 2027.
 
 ## What the data shows
 

@@ -1,6 +1,6 @@
 # 20 manufacturers paid 11.65 trillion soums of tax in the first half of 2026. Three industries carry most of it.
 
-Post on LinkedIn, 30 Dec 2026.
+Prepared for LinkedIn; not posted.
 
 ## What the data shows
 

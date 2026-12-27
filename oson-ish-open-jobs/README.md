@@ -1,6 +1,6 @@
 # On 6 December, 84,359 jobs were open on Oson Ish. Every sixth was at a sewing machine.
 
-Post on LinkedIn, 2 Jan 2027.
+Prepared for LinkedIn; not posted.
 
 ## What the data shows
 

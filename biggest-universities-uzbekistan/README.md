@@ -1,6 +1,6 @@
 # Kimyo International University in Tashkent has 68,874 students, more than twice as many as the National University of Uzbekistan.
 
-Post on LinkedIn, 27 Jan 2027.
+Post on LinkedIn, 24 Jan 2027.
 
 ## What the data shows
 

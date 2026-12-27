@@ -1,6 +1,6 @@
 # From January to October 2026, every month was warmer than normal at the Tashkent weather station.
 
-Post on LinkedIn, 31 Dec 2026.
+Prepared for LinkedIn; not posted.
 
 ## What the data shows
 

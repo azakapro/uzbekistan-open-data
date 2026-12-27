@@ -1,6 +1,6 @@
 # The two most-read sports names of Uzbekistan on Wikipedia in 2026 were figure skaters from the 1998 Olympic team.
 
-Post on LinkedIn, 3 Jan 2027.
+Prepared for LinkedIn; not posted.
 
 ## What the data shows
 

@@ -1,6 +1,6 @@
 # Uzbekistan has won 50 Olympic medals. 43 of them came from four fighting sports.
 
-Post on LinkedIn, 5 Jan 2027.
+Prepared for LinkedIn; not posted.
 
 ## What the data shows
 

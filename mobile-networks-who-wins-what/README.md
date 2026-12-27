@@ -1,6 +1,6 @@
 # Ucell has the fastest mobile internet in Uzbekistan. Uzmobile reaches the most places. Beeline is best for games.
 
-Post on LinkedIn, 26 Jan 2027.
+Post on LinkedIn, 21 Jan 2027.
 
 ## What the data shows
 

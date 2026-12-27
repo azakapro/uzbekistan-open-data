@@ -1,6 +1,6 @@
 # Yandex Go has 679,744 ratings in Uzbekistan's App Store. The next taxi app, Uklon, has 55,830.
 
-Post on LinkedIn, 25 Jan 2027.
+Post on LinkedIn, 2 Jan 2027.
 
 ## What the data shows
 

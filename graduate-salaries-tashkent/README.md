@@ -1,6 +1,6 @@
 # A graduate of Inha earns 12.6 million soums a month in the first year after university. A graduate of the Uzbek Language University earns 3.6 million.
 
-Post on LinkedIn, 31 Jan 2027.
+Post on LinkedIn, 20 Jan 2027.
 
 ## What the data shows
 

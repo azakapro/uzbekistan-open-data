@@ -4,7 +4,7 @@
 
 ### Open data, sources and charts behind my LinkedIn posts about Uzbekistan
 
-![Posts](https://img.shields.io/badge/posts-38-2F6FD6?style=for-the-badge)
+![Posts](https://img.shields.io/badge/posts-43-2F6FD6?style=for-the-badge)
 ![Sources](https://img.shields.io/badge/sources-public%20only-3A9E6B?style=for-the-badge)
 ![Data licence](https://img.shields.io/badge/data-CC%20BY%204.0-7D8491?style=for-the-badge)
 ![Code licence](https://img.shields.io/badge/code-MIT-7D8491?style=for-the-badge)
@@ -18,6 +18,13 @@ Every chart I post comes with its numbers. Each folder below holds one post: the
 ## Gallery
 
 <table>
+<tr>
+<td align="center" valign="top" width="20%"><a href="world-heritage-sites/"><img src="gallery/world-heritage-sites.jpg" width="150" alt="In 2026 Tashkent&#x27;s modernist architecture became Uzbekistan&#x27;s eighth…"></a><br><sub><b>In 2026 Tashkent&#x27;s modernist architecture became Uzbekistan&#x27;s eighth…</b><br>27 Dec 2026</sub></td>
+<td align="center" valign="top" width="20%"><a href="new-cars-by-make-2026/"><img src="gallery/new-cars-by-make-2026.jpg" width="150" alt="Every fourth new car sold in Uzbekistan in January-November 2026 was…"></a><br><sub><b>Every fourth new car sold in Uzbekistan in January-November 2026 was…</b><br>27 Dec 2026</sub></td>
+<td align="center" valign="top" width="20%"><a href="savings-vs-debt-by-region/"><img src="gallery/savings-vs-debt-by-region.jpg" width="150" alt="For every 100 soums people in Uzbekistan owe the banks, they keep 78…"></a><br><sub><b>For every 100 soums people in Uzbekistan owe the banks, they keep 78…</b><br>26 Dec 2026</sub></td>
+<td align="center" valign="top" width="20%"><a href="yandex-maps-growth-2026/"><img src="gallery/yandex-maps-growth-2026.jpg" width="150" alt="Restaurants listed on Yandex Maps in Uzbekistan grew by 69.5% in the…"></a><br><sub><b>Restaurants listed on Yandex Maps in Uzbekistan grew by 69.5% in the…</b><br>26 Dec 2026</sub></td>
+<td align="center" valign="top" width="20%"><a href="uz-domain-zone/"><img src="gallery/uz-domain-zone.jpg" width="150" alt="185,854 domains end in .uz. At the start of the year there were…"></a><br><sub><b>185,854 domains end in .uz. At the start of the year there were…</b><br>25 Dec 2026</sub></td>
+</tr>
 <tr>
 <td align="center" valign="top" width="20%"><a href="bank-money-vs-app-users/"><img src="gallery/bank-money-vs-app-users.jpg" width="150" alt="TBC, Anorbank and Uzum Bank hold 3.4% of all bank assets in Uzbekistan"></a><br><sub><b>TBC, Anorbank and Uzum Bank hold 3.4% of all bank assets in Uzbekistan</b><br>24 Dec 2026</sub></td>
 <td align="center" valign="top" width="20%"><a href="github-developers-uzbekistan/"><sub><b>Three GitHub accounts from Uzbekistan have more than a thousand…</b><br>23 Dec 2026<br>(figures only, no names)</sub></a></td>
@@ -89,6 +96,11 @@ Five charts from the draft law published by the Ministry of Economy and Finance 
 
 | Posted | Post | Source |
 |---|---|---|
+| 27 Dec 2026 | [In 2026 Tashkent's modernist architecture became Uzbekistan's eighth World Heritage site.](world-heritage-sites/) | UNESCO World Heritage Centre, December 2026. |
+| 27 Dec 2026 | [Every fourth new car sold in Uzbekistan in January-November 2026 was a Chevrolet Cobalt.](new-cars-by-make-2026/) | Automotive Business Association of Uzbekistan (ABA), November 2026 review and infographic, 11 December 2026, b |
+| 26 Dec 2026 | [For every 100 soums people in Uzbekistan owe the banks, they keep 78 soums there in…](savings-vs-debt-by-region/) | Central Bank of Uzbekistan, loans and deposits by region as of 1 November 2026. Bank deposits and bank loans o |
+| 26 Dec 2026 | [Restaurants listed on Yandex Maps in Uzbekistan grew by 69.5% in the first 11 months of…](yandex-maps-growth-2026/) | Yandex Maps study of organisation cards, views and reviews, reported by Kursiv Uzbekistan, 18 December 2026 |
+| 25 Dec 2026 | [185,854 domains end in .uz. At the start of the year there were 143,785.](uz-domain-zone/) | cctld.uz (the .uz registry), 6 December 2026. |
 | 24 Dec 2026 | [TBC, Anorbank and Uzum Bank hold 3.4% of all bank assets in Uzbekistan](bank-money-vs-app-users/) | Central Bank of Uzbekistan, App Store, Google Play |
 | 23 Dec 2026 | [Three GitHub accounts from Uzbekistan have more than a thousand followers. 22,564 do not](github-developers-uzbekistan/) | GitHub API, 6 December 2026 |
 | 23 Dec 2026 | [Uzbekistan's businesses used 119 trillion soums of tax breaks in 2025. 20 companies got…](tax-breaks-2025/) | Tax Committee, register of tax benefits for 2025 (Excel file linked by the… |

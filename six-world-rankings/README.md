@@ -1,6 +1,6 @@
 # Uzbekistan is the 7th chess country in the world and the 60th football country.
 
-Post on LinkedIn, 21 Jan 2027.
+Prepared for LinkedIn; not posted.
 
 ## What the data shows
 

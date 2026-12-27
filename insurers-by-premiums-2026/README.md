@@ -1,6 +1,6 @@
 # Three companies collect almost half of all insurance premiums in Uzbekistan.
 
-Post on LinkedIn, 28 Jan 2027.
+Post on LinkedIn, 31 Dec 2026.
 
 ## What the data shows
 

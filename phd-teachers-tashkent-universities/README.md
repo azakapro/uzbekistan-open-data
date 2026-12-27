@@ -1,6 +1,6 @@
 # One teacher with a PhD for every 20 students at New Uzbekistan University. At MDIS, one for every 641.
 
-Post on LinkedIn, 24 Jan 2027.
+Post on LinkedIn, 3 Jan 2027.
 
 ## What the data shows
 

@@ -1,6 +1,6 @@
 # I tried to find AI tools that work in Uzbek and that anyone can open today. I found nine.
 
-Post on LinkedIn, 29 Jan 2027.
+Post on LinkedIn, 5 Jan 2027.
 
 ## What the data shows
 

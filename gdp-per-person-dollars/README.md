@@ -1,6 +1,6 @@
 # Uzbekistan's GDP per person is $4,575 in 2026, by the IMF's October estimate. The road there was not straight.
 
-Post on LinkedIn, 20 Jan 2027.
+Prepared for LinkedIn; not posted.
 
 ## What the data shows
 

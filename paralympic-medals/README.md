@@ -1,6 +1,6 @@
 # Uzbekistan's Paralympians have won 77 medals in four Games. The Olympic team has 50 in thirty years.
 
-Post on LinkedIn, 22 Jan 2027.
+Prepared for LinkedIn; not posted.
 
 ## What the data shows
 
