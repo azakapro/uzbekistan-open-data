@@ -1,0 +1,24 @@
+school,branch,address,who_it_teaches,price,lat,lon,position,address_source
+MARS IT School,Tinchlik,Beruniy 35A,ages 9-17,paid,41.334981,69.215318,school's own site,marsit.uz
+MARS IT School,Yunusabad,Yangishahar 10,ages 9-17,paid,41.3672,69.2864,school's own site,marsit.uz
+MARS IT School,Chilanzar,"Chilanzar 8th quarter, house 2",ages 9-17,paid,41.287012,69.205244,school's own site,marsit.uz
+MARS IT School,Buyuk Ipak Yuli,Buyuk Ipak Yuli 152/1,ages 9-17,paid,41.327012,69.337571,school's own site,marsit.uz
+MARS IT School,Sergeli,Sugdiyona mahalla,ages 9-17,paid,41.216019,69.226035,school's own site,marsit.uz
+MARS IT School,Minor,Qiyot 1A,ages 9-17,paid,41.323843,69.281794,school's own site,marsit.uz
+CoddyCamp,Yashnobod,Karasu 35,ages 7-17,paid,41.29842,69.34194,OpenStreetMap address,coddycamp.uz; Spot.uz 14 Dec 2026
+CoddyCamp,Yunusobod,Akhmad Donish 47,ages 7-17,paid,41.3690,69.2905,approximate (by Yunusobod metro),coddycamp.uz; Spot.uz 14 Dec 2026
+CoddyCamp,Sergeli,Mirza Tursunzoda 24,ages 7-17,paid,41.21207,69.21487,approximate (street),coddycamp.uz; Spot.uz 14 Dec 2026
+CoddyCamp,Buyuk Ipak Yoli,Sayohat 2,ages 7-17,paid,41.32680,69.33884,OpenStreetMap (Bon! cafe at the same address),coddycamp.uz; Spot.uz 14 Dec 2026
+CoddyCamp,Novza,Bunyodkor 7G,ages 7-17,paid,41.29546,69.22840,OpenStreetMap address,coddycamp.uz; Spot.uz 14 Dec 2026
+CoddyCamp,Ganga,Sebzar 4B,ages 7-17,paid,41.33134,69.24954,OpenStreetMap address,coddycamp.uz; Spot.uz 14 Dec 2026
+Najot Ta'lim,Chilonzor,Katartal 1B (Chilanzar 9),mainly ages 16-35,paid,41.28584,69.20358,OpenStreetMap address,kurslar.najottalim.uz; Spot.uz 14 Dec 2026
+Najot Ta'lim,Xadra,Khadra 1,mainly ages 16-35,paid,41.32444,69.24488,OpenStreetMap address,kurslar.najottalim.uz; Spot.uz 14 Dec 2026
+PROWEB,Aybek 1,Aybek 16,mostly from age 14,paid,41.29691,69.27449,OpenStreetMap address,proweb.uz; Spot.uz 14 Dec 2026
+PROWEB,Aybek 2,Aybek 12,mostly from age 14,paid,41.29750,69.27393,OpenStreetMap address,proweb.uz; Spot.uz 14 Dec 2026
+PDP Academy,,Beruniy 3A,not stated,paid,41.32650,69.22837,OpenStreetMap,pdpa.uz
+IT STEP Academy,,Amir Temur 15,all ages,paid,41.30577,69.27977,OpenStreetMap address,tashkent.itstep.org
+Cyber Science,,Taras Shevchenko 20,from age 7,paid,41.30176,69.27386,OpenStreetMap address,Spot.uz 14 Dec 2026
+Fintech Hub,,Afrosiab 4,from age 7,paid,41.30211,69.26902,OpenStreetMap address (4B),Spot.uz 14 Dec 2026
+Faraday,,"Makhtumkuli 114A, IT Park",from age 7,paid,41.30276,69.31478,OpenStreetMap,Spot.uz 14 Dec 2026
+BePro IT Academy,,Kirk-Kiz 10,adults and children,paid,41.27553,69.22003,OpenStreetMap,beproedu.uz
+School 21,,Ziyolilar 13,from age 18,free,41.33840,69.33597,OpenStreetMap,21-school.uz; Spot.uz 14 Dec 2026
