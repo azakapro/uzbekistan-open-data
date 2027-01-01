@@ -25,7 +25,7 @@ C=[("JAN",[("cn","NIO","electric cars")]),
 ("FEB",[("us","Techstars","startup accelerator"),("ru","KU: Ramen","restaurant")]),
 ("MAR",[]),
 ("APR",[("us","DoubleTree","hotel by Hilton")]),
-("MAY",[("fr","ibis","hotel"),("ch","Mövenpick","hotel")]),
+("MAY",[("fr","ibis","hotel")]),
 ("JUN",[("ru","DNS","electronics store"),("am","Shirak Avia","airline")]),
 ("JUL",[("ru","MIUZ Diamonds","jewellery"),("kg","Asman Airlines","airline")]),
 ("AUG",[("ae","Etihad","airline")]),
@@ -44,6 +44,6 @@ for i,(mth,b) in enumerate(C):
     n=len(b); s=(ch-74)/max(n,2.0)*(0.92 if n==3 else .85)
     for j,(f,name,what) in enumerate(b):
         cy=y+(ch-74)/2+((n-1)/2-j)*s; flag(ax,f,x+66,cy,34); T(x+122,cy+17,name,15.5,fontweight='bold',zorder=6); T(x+122,cy-25,what,11.5,color=MUTED,zorder=6)
-done(fig,"237_New_in_Town_2026","The flag is the brand's home country; the month is the first opening, flight or launch. Read on 30 December 2026.\nSources: Spot.uz review of 2026, UzDaily, Etihad, CnEVPost, PrimaMedia, Hospitality & Catering News.")
+done(fig,"237_New_in_Town_2026","The flag is the brand's home country; the month is the first opening, flight or launch. Checked on 2 January 2027.\nSources: Spot.uz review of 2026, UzDaily, Etihad, Amway, CnEVPost, PrimaMedia.")
 
 import csv

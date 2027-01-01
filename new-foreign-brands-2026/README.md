@@ -1,4 +1,4 @@
-# 16 foreign brands from 10 countries came to Uzbekistan in 2026.
+# 15 foreign brands from 9 countries came to Uzbekistan in 2026.
 
 Post on LinkedIn, 4 Jan 2027.
 
@@ -15,8 +15,9 @@ Post on LinkedIn, 4 Jan 2027.
 - Rule: the first opening, flight or launch in the country happened in 2026.
 - Not a full register of foreign companies, but names people can meet in daily life.
 - Left out although some reviews list them: Volkswagen (in the country since 2020), MG (since 2024), Wuling (sold before 2026), Tank (premiere planned for February 2027).
-- The month of ibis and Mövenpick rests on few sources; some booking sites give March for Mövenpick.
-- No opening was found for March and December. Read on 30 December 2026.
+- Also left out: Mövenpick (a hotel in Samarkand since 2022-23; the Tashkent one of 2026 is its second), Swissôtel (open since August 2025) and NH (opens in 2027).
+- The month of ibis rests on few sources.
+- No opening was found for March and December. Checked on 2 January 2027.
 
 ## Files
 
@@ -30,21 +31,21 @@ Post on LinkedIn, 4 Jan 2027.
 ## The post
 
 ```
-16 foreign brands came to Uzbekistan in 2026. The image shows them month by month.
+15 foreign brands came to Uzbekistan in 2026. The image shows them month by month.
 
 → On the road: NIO
 → In the air: Etihad, Shirak Avia, Asman Airlines
-→ To stay: DoubleTree, ibis, Mövenpick
+→ To stay: DoubleTree and ibis
 → To eat and drink: KU: Ramen, The Coffee, Mom's Touch
 → To shop: DNS, MIUZ Diamonds, Amway
 → To pay: Apple Pay and Google Pay, both on 27 October
 → For founders: Techstars
 
-They come from 10 countries, from Brazil to South Korea.
+They come from 9 countries, from Brazil to South Korea.
 
 It is a list of names people can meet in daily life, not a full register of foreign companies.
 
-Sources: Spot.uz review of 2026, UzDaily, Etihad, CnEVPost, Hospitality & Catering News, PrimaMedia.
+Sources: Spot.uz review of 2026, UzDaily, Etihad, Amway, CnEVPost, PrimaMedia.
 
 #Uzbekistan #Tashkent #Business #Data
 ```
