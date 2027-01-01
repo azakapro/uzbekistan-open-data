@@ -1,6 +1,6 @@
 # Plov is on a UNESCO list. So are askiya, lazgi and the anecdotes of Nasreddin Hodja.
 
-Post on LinkedIn, 10 Jan 2027.
+Prepared for LinkedIn; not posted.
 
 ## What the data shows
 

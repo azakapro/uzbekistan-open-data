@@ -1,6 +1,6 @@
 # Uzbekistan is 77th of 139 economies in the Global Innovation Index 2026, up from 93rd in 2020. The detail is more interesting than the rank.
 
-Post on LinkedIn, 17 Jan 2027.
+Prepared for LinkedIn; not posted.
 
 ## What the data shows
 
